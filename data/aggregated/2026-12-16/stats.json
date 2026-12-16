@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-16",
+  "totalProducts": 446,
+  "totalSeries": 89,
+  "totalBrands": 23,
+  "priceStats": {
+    "min": 52,
+    "max": 485,
+    "average": 130.3949551569506,
+    "median": 115
+  },
+  "materialBreakdown": {
+    "Cork": 92,
+    "Natural Rubber": 230,
+    "NBR": 1,
+    "Cotton": 24,
+    "TPE": 9,
+    "PVC": 22,
+    "Jute": 3,
+    "PU Leather": 5
+  },
+  "featureBreakdown": {
+    "Eco-Friendly": 345,
+    "Non-Slip": 343,
+    "Lightweight": 85,
+    "Travel": 99,
+    "Antimicrobial": 90,
+    "Alignment Marks": 118,
+    "Reversible": 7,
+    "Premium": 85,
+    "Closed-Cell": 26
+  }
+}
