@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-30",
+  "totalBrands": 23,
+  "totalProducts": 444,
+  "uniqueSlugs": 444,
+  "duplicateSlugs": 0,
+  "totalSeries": 88,
+  "brands": [
+    {
+      "brandSlug": "42birds",
+      "productCount": 10
+    },
+    {
+      "brandSlug": "aloyoga",
+      "productCount": 13
+    },
+    {
+      "brandSlug": "ananday",
+      "productCount": 5
+    },
+    {
+      "brandSlug": "b-yoga",
+      "productCount": 14
+    },
+    {
+      "brandSlug": "gaiam",
+      "productCount": 2
+    },
+    {
+      "brandSlug": "gayo",
+      "productCount": 3
+    },
+    {
+      "brandSlug": "heathyoga",
+      "productCount": 6
+    },
+    {
+      "brandSlug": "houseofmats",
+      "productCount": 19
+    },
+    {
+      "brandSlug": "jadeyoga",
+      "productCount": 17
+    },
+    {
+      "brandSlug": "liforme",
+      "productCount": 51
+    },
+    {
+      "brandSlug": "manduka",
+      "productCount": 15
+    },
+    {
+      "brandSlug": "moonholi",
+      "productCount": 60
+    },
+    {
+      "brandSlug": "okoliving",
+      "productCount": 18
+    },
+    {
+      "brandSlug": "scoria",
+      "productCount": 44
+    },
+    {
+      "brandSlug": "shaktiwarrior",
+      "productCount": 18
+    },
+    {
+      "brandSlug": "stakt",
+      "productCount": 3
+    },
+    {
+      "brandSlug": "sumoyoga",
+      "productCount": 12
+    },
+    {
+      "brandSlug": "thesatoriconcept",
+      "productCount": 11
+    },
+    {
+      "brandSlug": "woloyoga",
+      "productCount": 4
+    },
+    {
+      "brandSlug": "yogadesignlab",
+      "productCount": 56
+    },
+    {
+      "brandSlug": "yogamatters",
+      "productCount": 51
+    },
+    {
+      "brandSlug": "yogibare",
+      "productCount": 6
+    },
+    {
+      "brandSlug": "yoloha",
+      "productCount": 6
+    }
+  ],
+  "priceStats": {
+    "min": 52,
+    "max": 480,
+    "average": 129.94425675675674,
+    "median": 115
+  },
+  "materialBreakdown": {
+    "Cork": 91,
+    "Natural Rubber": 231,
+    "NBR": 1,
+    "Cotton": 24,
+    "TPE": 9,
+    "PVC": 20,
+    "Jute": 3,
+    "PU Leather": 5
+  },
+  "featureBreakdown": {
+    "Eco-Friendly": 343,
+    "Non-Slip": 341,
+    "Lightweight": 83,
+    "Travel": 100,
+    "Antimicrobial": 90,
+    "Alignment Marks": 116,
+    "Reversible": 7,
+    "Premium": 84,
+    "Closed-Cell": 27
+  }
+}

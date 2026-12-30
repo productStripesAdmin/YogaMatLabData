@@ -1,0 +1,960 @@
+[
+  {
+    "brandId": "",
+    "brandSlug": "yogibare",
+    "name": "Warm Sand Yoga Mat",
+    "slug": "yogibare-non-slip-grip-yoga-mat-warm-sand",
+    "titleOriginal": "Warm Sand Yoga Mat",
+    "description": "Our signature non slip grip and firm, joint supportive cushioning. A space to move, breathe and take a moment for yourself.",
+    "thickness": {
+      "value": 4,
+      "unit": "mm",
+      "source": "description",
+      "originalText": "4 mm"
+    },
+    "texture": "Grippy",
+    "textures": [
+      "Grippy"
+    ],
+    "textureSource": "tags",
+    "textureConfidence": 0.75,
+    "features": [
+      "Eco-Friendly",
+      "Non-Slip",
+      "Alignment Marks"
+    ],
+    "productPageSections": [
+      {
+        "heading": "Details",
+        "items": [
+          "details:e,plan:void 0,done:!1};n=r,et(At,t,r),Se(h,()=>{let{plan:c}=r;r.done=!0,r.plan=void 0,Oe(At,t),c?.()},0)}let o=K(t);for(let r=0;r<o.length;r+=1){let c=o[r],i=O(c);if(i===\"button\"||i===\"input\"){et(ve,c,n);return}}},Ft=(t,e)=>{if(e&&at(t))return;let n=pe(t),o=vt(t);if(!o||n===\"auxclick\"&&o.button!==1)return;n===\"click\"&&Ae(t,o);let r=Io(t);!r||!C(U(r.href,pt(g)))||De(t,n,Ho(r.node,n,o))},ot=(t,e,n,o)=>(e?T(e,n):null)??T(t,o),Ht=(t,e)=>A(ot(t,e,\"formmethod\",\"method\")??\"\"),Uo=(t,e,n)=>lt(ot(t,e,\"formtarget\",\"target\")??Ce(),n),Ut=(t,e)=>{let n=ot(t,e,\"formaction\",\"action\");return n?U(n,pt(g)):U(oo(g))},Fe=(t,e)=>{let n=Ht(t,e);if(n===\"post\"||n===\"dialog\")return;let o=Ut(t,e);return o&&(o.protocol===\"https:\"||o.protocol===\"http:\")?o:void 0},He=(t,e)=>{if(Ht(t,e)!==\"post\")return;let n=Ut(t,e);return n&&(n.protocol===\"https:\"||n.protocol===\"http:\")?n:void 0},Ue=(t,e)=>{let n=Fe(t,e);if(C(n))return n;let o=Pt?He(t,e):void 0;return C(o)?o:void 0},We=(t,e)=>{if((e&&(O(e)===\"button\"?de:ye)(e))===t)try{return new ce(t,e)}catch{}return new ce(t)},Wt=t=>{let e=\"\",n=0;for(let o=0;o<t.length;o+=1){let r=Te(t,o);(r===13||r===10)&&(e+=`${B(t,n,o)}\\r",
+          "`,r===13&&Te(t,o+1)===10&&(o+=1),n=o+1)}return n===0?t:e+B(t,n)},Wo=t=>{try{return Wt($n(t))}catch{return\"\"}},$o=(t,e,n)=>{let o;try{o=We(t,e)}catch{return}try{let r=new P(n.href),c=new Dn;return le(o,(i,d)=>{Wn(c,Wt(d),typeof i==\"string\"?Wt(i):Wo(i))}),Ln(r,`?${Un(c)}`),U(bt(r))??n}catch{return n}},jo=(t,e)=>{let n=[],o=!0;try{le(We(t,e),(r,c)=>{typeof r!=\"string\"&&!j&&(o=!1),tt(n,[c,r])})}catch{return}return o?n:void 0},Ko=(t,e)=>{let n;if(typeof e!=\"string\"){n=Z(g,\"input\");let o=new j;Fn(vn(o),e),I(n,\"type\",\"file\"),Hn(n,An(o))}else e!==\"UTF-8\"&&A(t)===\"_charset_\"?(n=Z(g,\"textarea\"),mo(n,e)):(n=Z(g,\"input\"),I(n,\"type\",\"hidden\"),I(n,\"value\",e));return I(n,\"name\",t),n},$t=null,Bo=(t,e)=>{let n=Z(g,\"form\");for(let o=0;o<t.length;o+=2)t[o+1]!==null&&I(n,t[o],t[o+1]);for(let o=0;o<e.length;o+=1)Ot(n,Ko(e[o][0],e[o][1]));$t=n;try{Ot(ro(g),n),_e(n)}finally{$t=null,Qn(n)}},qo=t=>{if(!(!t||O(t)===\"input\"&&A(T(t,\"type\")??\"\")===\"image\"))return T(t,\"value\")??void 0},zo=t=>{ue(t)===$t&&ae(t)},$e=(t,e,n)=>{if(!Q(t))return G;if(Ht(t,e)===\"dialog\"){let l=Ee&&go(t,\"dialog\"),f=qo(e);return{__proto__:null,go:()=>(l&&Ee(l,f),!1)}}let r=Fe(t,e),c=Uo(t,e,n);if(C(r)){let l={target:yt?\"\":c,noReferrer:Et(T(t,\"rel\"),null,nt()),replaces:!1},f=$o(t,e,r);return f&&Q(t)?{__proto__:null,here:l.target===\"\",go:()=>(z(f,\"submit\",l),l.target===\"\")}:G}let i=Pt?He(t,e):void 0;if(C(i)){let l={target:yt?\"\":c,noReferrer:Et(T(t,\"rel\"),null,nt()),replaces:!1};return Q(t)?{__proto__:null,here:l.target===\"\",go:()=>(z(i,\"submit\",l),l.target===\"\")}:G}let d=Ut(t,e);if(!d)return G;let y=[\"action\",d.href,\"method\",ot(t,e,\"formmethod\",\"method\"),\"enctype\",ot(t,e,\"formenctype\",\"enctype\"),\"target\",c||\"_self\",\"accept-charset\",T(t,\"accept-charset\"),\"rel\",T(t,\"rel\")],s=jo(t,e);return s&&Q(t)?{__proto__:null,go:()=>(Bo(y,s),c===\"\")}:G},Go=(t,e,n)=>({__proto__:null,plan:()=>$e(t,e,n)}),je=new F,jt=t=>{if(!t.isTrusted)return;let e=H(je,t);if(e){e();return}let n=ue(t);if(O(n)!==\"form\"||ut(n)!==g)return;let o=fe?fe(t):null;if(!Ue(n,o))return;let r=o?H(ve,o):void 0,c=r&&!r.done?r:void 0;De(t,\"submit\",Go(n,o,c?.details??wt),c,je)},Y=t=>{try{return so(t)}catch{return null}},Yo=t=>{try{return co(t)}catch{try{return lo(t)}catch{return null}}},Xo=(t,e,n)=>{let o=Yo(t);if(o)return o;let r=L(t);return r===null&&(n||t!==e)?Y(t):r},Kt=t=>{try{return O(t)!==\"fieldset\"&&uo(t,\":disabled\")}catch{return!1}},Vo=t=>{try{let e=O(t);if(e===\"summary\"){let o=L(t);return O(o)===\"details\"&&po(o,\":scope > summary\")===t}if(e===\"button\"){let o=ao(t);return(o===\"submit\"||o===\"reset\")&&de(t)!==null&&!Kt(t)}let n=e===\"input\"?io(t):\"\";return n===\"submit\"||n===\"image\"||n===\"reset\"?ye(t)!==null&&!Kt(t):n===\"checkbox\"||n===\"radio\"||n===\"file\"||n===\"color\"}catch{return!1}},Jo=(t,e,n)=>{let o,r;try{o=ut(t),r=ft(t)}catch{return}if(!(o!==g||(n?ft(t,Yr):r)===g))for(let c=t;c!==null;){let i=O(c);if(i===\"a\"||i===\"area\")return i===\"a\"||Q(c)?c:void 0;if(!e||Vo(c))return;c=Xo(c,r,n)}},Ke=t=>{t.here?Dt(t.go):t.go()},Be=(t,e,n,o)=>{let r=Jo(t,e,n);return!r||!C(Ie(r))?!1:(Ke(Le(r,\"click\",o)),!0)},Qo=t=>{if(at(t))return;let e=vt(t);e&&Ae(t,e)},qe=t=>{Y(t)!==null&&(x(t,\"submit\",jt,!0),x(t,\"click\",Qo,!0))},Bt=t=>{try{for(let e=ft(t);Y(e)!==null;e=ft(Y(e)))qe(e)}catch{}},Zo=t=>{try{return L(t)===null}catch{return!1}},mt=t=>{let e=K(t);for(let n=0;n<e.length;n+=1)Zo(e[n])&&qe(e[n])},tr=t=>{try{return ut(K(t)[0])===g}catch{return!1}},ze=t=>{tr(t)&&(mt(t),Ft(t,!0))},Ge=HTMLFormElement.prototype.requestSubmit;typeof Ge==\"function\"&&(HTMLFormElement.prototype.requestSubmit={requestSubmit(...t){return Bt(this),k(Ge,this,t)}}.requestSubmit);let er=t=>{try{return pe(t)}catch{return}};HTMLElement.prototype.click={click(){Bt(this),(Kt(this)||!Be(this,!0,!0,wt))&&ge(this)}}.click,EventTarget.prototype.dispatchEvent={dispatchEvent(t){if(er(t)===\"click\"&&(Bt(this),!at(t))){let e=vt(t);if(e&&Be(this,fo(t),yo(t),e))return!0}return ho(this,t)}}.dispatchEvent,HTMLFormElement.prototype.submit={submit(){let t=O(this)===\"form\"&&ut(this)===g&&Ue(this,null)?$e(this,null,wt):void 0;if(t){Ke(t);return}_e(this)}}.submit;let nr=t=>{let e=R(Xr,t);return e!==null&&R(Vr,e[1]??\"\")!==null};m.windowOpen===\"enforce\"&&(h.open={open(t,e,n){let o=t===void 0?\"\":`${t}`,r=e===void 0?\"_blank\":`${e}`,c=n===void 0?\"\":`${n}`,i=U(o,pt(g));if(!C(i))return we(h,o,r,c);let d={target:yt?\"\":lt(r||\"_blank\",wt),noReferrer:nr(c)||nt(),replaces:!1};return d.target===\"\"?Dt(()=>z(i,\"navigate\",d)):z(i,\"navigate\",d),null}}.open);let or=p(Element.prototype.attachShadow),rr=u(ShadowRoot.prototype,\"mode\"),rt=(t,e)=>{let n=Object.getOwnPropertyDescriptor(t,e);return n?.get?p(n.get):void 0},qt=rt(ShadowRoot.prototype,\"clonable\"),Ye=rt(ShadowRoot.prototype,\"delegatesFocus\"),Xe=rt(ShadowRoot.prototype,\"serializable\"),Ve=rt(ShadowRoot.prototype,\"slotAssignment\"),Je=rt(ShadowRoot.prototype,\"customElementRegistry\"),sr=h.customElements,cr=Boolean,lr=Node.prototype.cloneNode,ir=Document.prototype.importNode,Qe=HTMLElement.prototype.attachInternals,X=u(Node.prototype,\"firstChild\"),ar=u(Node.prototype,\"lastChild\"),gt=u(Node.prototype,\"nextSibling\"),pr=p(Node.prototype.contains),Ze=u(Node.prototype,\"nodeName\"),ur=u(Element.prototype,\"shadowRoot\"),tn=u(HTMLTemplateElement.prototype,\"content\"),fr=p(Element.prototype.matches),zt=t=>{try{return ur(t)}catch{return null}},en=t=>O(t)===\"template\"&&J(t)===xn,dr=t=>{try{return!fr(t,\":defined\")}catch{return!1}},yr=t=>{let e={__proto__:null,mode:\"closed\",clonable:!0};if(Ye&&(e.delegatesFocus=Ye(t)),Xe&&(e.serializable=Xe(t)),Ve&&(e.slotAssignment=Ve(t)),Je){let n=Je(t);n!==sr&&(e.customElementRegistry=n)}return e},Gt=new F,nn=new Ct,Yt=!1,W,Xt=new Ct,on=(t,e)=>{let n=e,o=!1;if(qt&&e!==null&&(typeof e==\"object\"||typeof e==\"function\")){let c=`${e.mode}`,i=cr(e.clonable);o=i&&c===\"closed\",n={__proto__:e,mode:c,clonable:i&&!o}}let r=or(t,n);return x(r,\"submit\",jt,!0),rr(r)===\"closed\"&&(x(r,\"click\",ze,!0),x(r,\"auxclick\",ze,!0),x(r,\"focusin\",mt,!0)),o&&(et(Gt,t,r),Mt(nn,r),Yt=!0),r},rn=(t,e,n)=>{let o;try{o=on(e,yr(t))}catch{return}for(let r=X(t);r;r=gt(r))Ot(o,n(r))},sn=(t,e,n,o=X(t))=>{for(let r=o,c=X(e);r&&c;)n(r,c),r=gt(r),c=gt(c)},hr=(t,e,n)=>{let o={__proto__:null},r=0;for(let i=t,d=L(i)||Y(i);d;i=d,d=L(i)||Y(i))o[r]=i,r+=1;let c=e;for(;c&&r>0;){r-=1;let i=o[r],d=L(i),y=null;d?n(c,d,(s,l)=>{l===i&&(y=s)}):y=zt(c),c=y}return c},cn=t=>{if(!W||!dr(t)||dt(Xt,t))return;let e=hr(t,W.source,W.pairs),n=e&&H(Gt,e);n&&O(t)===Nt(e)&&J(t)===J(e)&&(Mt(Xt,t),rn(n,t,W.cloneChild))},mr={attachShadow(t){return cn(this),on(this,t)}}.attachShadow;if(Element.prototype.attachShadow=mr,Qe&&(HTMLElement.prototype.attachInternals={attachInternals(...t){return cn(this),k(Qe,this,t)}}.attachInternals),qt){let{configurable:t,enumerable:e}=Object.getOwnPropertyDescriptor(ShadowRoot.prototype,\"clonable\");be(ShadowRoot.prototype,\"clonable\",{__proto__:null,configurable:t,enumerable:e,get:Object.getOwnPropertyDescriptor({get clonable(){return dt(nn,this)||qt(this)}},\"clonable\").get})}let gr=(t,e,n,o,r)=>{let c={__proto__:null},i=0,d=(y,s)=>{c[i]=y,c[i+1]=s,i+=2};for(r?d(t,e):o(t,e,d);i>0;){i-=2;let y=c[i],s=c[i+1];if(Ze(y)===Ze(s)){let l=H(Gt,y);l&&!dt(Xt,s)&&rn(l,s,n),o(y,s,d),en(y)&&en(s)&&d(tn(y),tn(s));let f=zt(y),a=zt(s);f&&a&&d(f,a)}}},Vt=(t,e,n,o,r,c=sn,i=!0)=>{if(!Yt)return k(t,e,n);let d=W;W={__proto__:null,source:o,cloneChild:r,pairs:c};let y;try{y=k(t,e,n)}finally{W=d}return gr(o,y,r,c,i),y},Jt={cloneNode(...t){return Vt(lr,this,t,this,e=>k(Jt,e,[!0]))}}.cloneNode;Node.prototype.cloneNode=Jt;let ln={importNode(...t){return Vt(ir,this,t,t[0],e=>k(ln,this,[e,!0]))}}.importNode;Document.prototype.importNode=ln;let _r=u(Range.prototype,\"startContainer\"),Er=u(Range.prototype,\"startOffset\"),wr=u(Range.prototype,\"endContainer\"),Tr=u(Range.prototype,\"commonAncestorContainer\"),Rr=Range.prototype.cloneContents,Sr=Range.prototype.extractContents,an=(t,e)=>{if(t===e||!pr(t,e))return null;let n=e;for(;L(n)!==t;)n=L(n);return n},br=(t,e)=>{let n=X(t);for(let o=e;n&&o>0;o-=1)n=gt(n);return n},pn=(t,e,n,o)=>{if(!Yt)return k(t,e,n);let r=_r(e),c=Er(e),i=wr(e),d=(y,s,l)=>{let f=an(y,r),a=an(y,i);if(o&&(f||a||y===r||y===i)){let E=X(s),_=ar(s);f&&E&&l(f,E),a&&_&&l(a,_);return}sn(y,s,l,y===r?br(y,c):f??X(y))};return Vt(t,e,n,Tr(e),y=>k(Jt,y,[!0]),d,!1)};Range.prototype.cloneContents={cloneContents(...t){return pn(Rr,this,t,!1)}}.cloneContents,Range.prototype.extractContents={extractContents(...t){return pn(Sr,this,t,!0)}}.extractContents;let Or=typeof TrustedHTML==\"function\"?p(TrustedHTML.prototype.toString):void 0,Nr=h.trustedTypes,xr=typeof TrustedTypePolicyFactory==\"function\"?p(TrustedTypePolicyFactory.prototype.createPolicy):void 0,kr=typeof TrustedTypePolicy==\"function\"?p(TrustedTypePolicy.prototype.createHTML):void 0,st,Qt,Cr=t=>{if(st===void 0)try{st=xr(Nr,Qr,{__proto__:null,createHTML:e=>{if(e!==Qt)throw new TypeError(\"The exit interstitial policy makes only the markup that the guard opened.\");return e}})}catch{st=null}if(st){Qt=t;try{return kr(st,t)}catch{return}finally{Qt=void 0}}},un=(t,e)=>Jr[t]===!0||e&&t===\"noscript\",Mr=t=>{let e=\"\",n=0;Rt.lastIndex=0;for(let o=R(Rt,t);o;o=R(Rt,t)){let r=o[1]?Re(o[1],16):Re(o[2],10);e+=`${B(t,n,o.index)}${r<128?Ro(r):\"\\uFFFD\"}`,n=Rt.lastIndex}return A(e+B(t,n))===\"closed\"},Pr=(t,e,n)=>{if(n===\"script\"){let o=0;Tt.lastIndex=e;for(let r=R(Tt,t);r;r=R(Tt,t))if(r[1]===\"/\"){if(o<2)return r.index;o=1}else r[1]===\"\"?o=o===1?2:o:r[0]===\"-->\"?o=0:(o=o||1,Tt.lastIndex=r.index+2)}else if(n!==\"plaintext\"){se.lastIndex=e;for(let o=R(se,t);o;o=R(se,t))if(A(o[1])===n)return o.index}return-1},Ir=(t,e,n)=>{let o=!0,r;try{r=Or(t)}catch{o=!1,r=`${t}`}let c={__proto__:null},i=!1,d=(_,b)=>{let w=!b;$.lastIndex=_;for(let D=R($,r);D;D=R($,r)){if(D[2])return $.lastIndex;if(!w&&A(D[3])===\"shadowrootmode\"){w=!0;let te=D[4]??D[5]??D[6];if(te!==void 0&&Mr(te)){let mn=r[$.lastIndex-1],gn=D[6]===void 0&&(mn==='\"'||mn===\"'\")?$.lastIndex-1:$.lastIndex;c[gn-te.length]=gn,i=!0}}}return-1},y=un(e,n)?0:-1,s=y===0||kn[e]?-1:0,l;for(;s>=0;){l&&(s=Pr(r,s,l),l=void 0),ne.lastIndex=s;let _=s<0?null:R(ne,r);if(!_)break;if(s=ne.lastIndex,_[1])r[s]===\">\"?s+=1:r[s]===\"-\"&&r[s+1]===\">\"?s+=2:(oe.lastIndex=s,s=R(oe,r)?oe.lastIndex:-1);else if(_[2])re.lastIndex=s,s=R(re,r)?re.lastIndex:-1;else{let b=A(_[4]),w=_[3]===\"\";if(s=d(s,w&&b===\"template\"),w&&un(b,n)){y=s;break}l=w&&kn[b]?b:void 0}}if(y>=0){it.lastIndex=y;for(let _=R(it,r);_;_=R(it,r))d(it.lastIndex-1,!0),it.lastIndex=_.index+1}if(!i)return o?t:r;let f=\"\",a=0;for(St.lastIndex=0;R(St,r);){let _=c[St.lastIndex];_!==void 0&&(f+=`${B(r,a,St.lastIndex)}open`,a=_)}let E=f+B(r,a);return o?Cr(E)??t:E},Lr=t=>{try{return J(t)===xn?Nt(t):\"svg\"}catch{return}},Dr=[[Element.prototype,\"setHTMLUnsafe\",!0],[ShadowRoot.prototype,\"setHTMLUnsafe\",!0],[Document,\"parseHTMLUnsafe\",!1],[Element.prototype,\"setHTML\",!0],[ShadowRoot.prototype,\"setHTML\",!0],[Document,\"parseHTML\",!1]];for(let[t,e,n]of Dr){let o=t[e];typeof o==\"function\"&&(t[e]={[e](...r){return r.length>0&&(r[0]=Ir(r[0],Lr(this),n)),k(o,this,r)}}[e])}let _t=()=>{S&&x(S,\"navigate\",Po,!0),q(h,\"click\",Ft,!0),q(h,\"auxclick\",Ft,!0),q(h,\"submit\",jt,!0),q(h,\"formdata\",zo,!0),q(h,\"click\",mt,!0),q(h,\"focusin\",mt,!0)};_t();let N=Reflect.apply,vr=Document.prototype.open,Zt=Document.prototype.write,Ar=Document.prototype.writeln,V=h.trustedTypes,fn=V?.emptyHTML??\"\",dn=g.implementation.createDocument(null,null,null),Fr=u(DOMException.prototype,\"name\"),yn=t=>{try{return Fr(t)===\"InvalidStateError\"}catch{return!1}},Hr=(t,e,n)=>{try{N(e,dn,n)}catch(o){if(!yn(o))throw o}try{N(Zt,t,[fn])}finally{_t()}return N(e,t,n)},Ur=()=>{let t=Reflect.get,e=Proxy,n=typeof V?.isHTML==\"function\"?p(V.isHTML):void 0,o=s=>{let l=[];for(let f=0;f<s.length;f+=1){let a=s[f];tt(l,n&&n(V,a)?a:`${a}`)}return l},r,c=(s,l)=>{if(s.length!==l.length)return!1;for(let f=0;f<s.length;f+=1)if(s[f]!==l[f])return!1;return!0},i=s=>(...l)=>{let f=r;if(r=void 0,f?.replays)return c(f.args,l)?f.value:N(s,void 0,l);if(!f)return N(s,void 0,l);try{let a=N(s,void 0,l);f.value=a==null?a:`${a}`}catch(a){throw f.threw=!0,a}return f.args=l,f.value},d=s=>s===null||typeof s!=\"object\"&&typeof s!=\"function\"?s:new e({__proto__:null},{__proto__:null,get(l,f){let a=t(s,f);return f===\"createHTML\"&&typeof a==\"function\"?i(a):a}}),y=h.TrustedTypePolicyFactory;if(V&&typeof y==\"function\"){let s=y.prototype,l=s.createPolicy,f={createPolicy(...a){if(this!==V||a.length===0)return N(l,this,a);let E=`${a[0]}`,_=a.length>1?a[1]:void 0;return N(l,this,[E,E===\"default\"?d(_):_])}};Object.defineProperty(s,\"createPolicy\",{...Object.getOwnPropertyDescriptor(s,\"createPolicy\"),value:f.createPolicy})}return(s,l,f)=>{let a=o(f),E={__proto__:null,replays:!1,threw:!1,args:void 0,value:void 0};r=E;try{N(l,dn,a)}catch(_){if(E.threw||!yn(_))throw _}finally{r=void 0}try{N(Zt,s,[fn])}finally{_t()}E.args&&(E.replays=!0,r=E);try{return N(l,s,a)}finally{r=void 0}}},hn=m.writeOnce===!0?Ur():Hr,Wr={open(...t){try{return N(vr,this,t)}finally{_t()}},write(...t){return hn(this,Zt,t)},writeln(...t){return hn(this,Ar,t)}};for(let t of[\"open\",\"write\",\"writeln\"])Object.defineProperty(Document.prototype,t,{...Object.getOwnPropertyDescriptor(Document.prototype,t),value:Wr[t]})}Cn({\"site\":\"yogi-bare.co.uk\",\"exitPath\":\"\\/url\"});})();",
+          "//# sourceURL=exit-interstitial.js",
+          "</script>",
+          "<meta charset=\"UTF-8\">",
+          "<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">",
+          "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"theme-color\" content=\"#5b1d10\">",
+          "<link rel=\"canonical\" href=\"https://www.yogi-bare.co.uk/products/non-slip-grip-yoga-mat-warm-sand\">",
+          "<!-- ======================= Broadcast Theme V8.1.0 ========================= -->",
+          "<link rel=\"icon\" type=\"image/png\" href=\"//www.yogi-bare.co.uk/cdn/shop/files/yogibare_logos_star-01_-_Copy.png?crop=center&height=32&v=1691682626&width=32\">",
+          "<link rel=\"preconnect\" href=\"https://fonts.shopifycdn.com\" crossorigin><!-- Title and description ================================================ -->",
+          "<title>",
+          "Shop Yogi Bare Warm Sand Non Slip Ultra Grip Yoga Mat",
+          "</title>",
+          "<meta name=\"description\" content=\"Shop the Yogi Bare Warm Sand Yoga Mat pairs an ultra grip non slip surface with 4 mm of joint supportive cushioning and alignment markings to guide your practice.\">",
+          "<meta property=\"og:site_name\" content=\"Yogi Bare\">",
+          "<meta property=\"og:url\" content=\"https://www.yogi-bare.co.uk/products/non-slip-grip-yoga-mat-warm-sand\">",
+          "<meta property=\"og:title\" content=\"Shop Yogi Bare Warm Sand Non Slip Ultra Grip Yoga Mat\">",
+          "<meta property=\"og:type\" content=\"product\">",
+          "<meta property=\"og:description\" content=\"Shop the Yogi Bare Warm Sand Yoga Mat pairs an ultra grip non slip surface with 4 mm of joint supportive cushioning and alignment markings to guide your practice.\"><meta property=\"og:image\" content=\"http://www.yogi-bare.co.uk/cdn/shop/files/Warm_Sand_Website_1.jpg?v=1771066166\">",
+          "<meta property=\"og:image:secure_url\" content=\"https://www.yogi-bare.co.uk/cdn/shop/files/Warm_Sand_Website_1.jpg?v=1771066166\">",
+          "<meta property=\"og:image:width\" content=\"1920\">",
+          "<meta property=\"og:image:height\" content=\"1920\"><meta property=\"og:price:amount\" content=\"70.00\">",
+          "<meta property=\"og:price:currency\" content=\"USD\"><meta name=\"twitter:card\" content=\"summary_large_image\">",
+          "<meta name=\"twitter:title\" content=\"Shop Yogi Bare Warm Sand Non Slip Ultra Grip Yoga Mat\">",
+          "<meta name=\"twitter:description\" content=\"Shop the Yogi Bare Warm Sand Yoga Mat pairs an ultra grip non slip surface with 4 mm of joint supportive cushioning and alignment markings to guide your practice.\">",
+          "<!-- CSS ================================================================== -->",
+          "<link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/figtree/figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n5.ad5b4b72b59a00358afc706450c864c3c8323842.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/libre_caslon_text/librecaslontext_i4.6006c7d91a651dda74488d42fbeedf5e4d6b59ef.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2\" type=\"font/woff2\" crossorigin><link href=\"//www.yogi-bare.co.uk/cdn/shop/t/116/assets/theme.css?v=16727466340529793661794842448\" rel=\"stylesheet\" type=\"text/css\" media=\"all\" />",
+          "<!-- Theme Javascript ============================================================== -->",
+          "<!-- Shopify app scripts =========================================================== -->"
+        ],
+        "confidence": 0.8500000000000001
+      }
+    ],
+    "shopifyId": 7911519846538,
+    "shopifyHandle": "non-slip-grip-yoga-mat-warm-sand",
+    "shopifyVendor": "Yogi Bare",
+    "shopifyProductType": "Yoga Mat",
+    "shopifyTags": [
+      "_Bestseller",
+      "LIVE",
+      "Mat",
+      "review-non-slip-mat",
+      "wholesale"
+    ],
+    "shopifyCreatedAt": "2024-02-27T10:56:10+00:00",
+    "shopifyPublishedAt": "2025-12-10T13:20:31+00:00",
+    "shopifyUpdatedAt": "2026-12-30T23:53:07+00:00",
+    "variantsCount": 1,
+    "minPrice": 70,
+    "maxPrice": 70,
+    "variantPriceValues": [
+      70
+    ],
+    "priceCurrency": "USD",
+    "minGrams": 2300,
+    "maxGrams": 2300,
+    "variantGramsValues": [
+      2300
+    ],
+    "variantGramsZeroOrMissingCount": 0,
+    "variantGramsCoverage": 1,
+    "variantGramsAllZeroOrMissing": false,
+    "isAvailable": false,
+    "thicknessMmMin": 4,
+    "thicknessMmMax": 4,
+    "thicknessMmx10Values": [
+      40
+    ],
+    "shopifyOptions": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Warm_Sand_Website_1.jpg?v=1771066166",
+        "width": 1920,
+        "height": 1920,
+        "position": 1
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Warm_Sand_Website_13.jpg?v=1771066166",
+        "width": 1920,
+        "height": 1920,
+        "position": 2
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/YB-WarmSand.jpg?v=1771066166",
+        "width": 2000,
+        "height": 2000,
+        "position": 3
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Warm_Sand_website_11.jpg?v=1771066166",
+        "width": 1920,
+        "height": 1920,
+        "position": 4
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Warm_Sand_Website_2.jpg?v=1771066166",
+        "width": 1920,
+        "height": 1920,
+        "position": 5
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Warm_Sand_Website_12.jpg?v=1771066166",
+        "width": 1920,
+        "height": 1920,
+        "position": 6
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Warm_Sand_Website_3.jpg?v=1771066166",
+        "width": 1920,
+        "height": 1920,
+        "position": 7
+      }
+    ]
+  },
+  {
+    "brandId": "",
+    "brandSlug": "yogibare",
+    "name": "Desert Rose Yoga Mat",
+    "slug": "yogibare-non-slip-grip-yoga-mat-desert-rose",
+    "titleOriginal": "Desert Rose Yoga Mat",
+    "description": "Our signature non slip grip and firm, joint supportive cushioning. A space to move, breathe and take a moment for yourself.",
+    "thickness": {
+      "value": 4,
+      "unit": "mm",
+      "source": "description",
+      "originalText": "4 mm"
+    },
+    "texture": "Grippy",
+    "textures": [
+      "Grippy"
+    ],
+    "textureSource": "tags",
+    "textureConfidence": 0.75,
+    "features": [
+      "Eco-Friendly",
+      "Non-Slip",
+      "Alignment Marks"
+    ],
+    "productPageSections": [
+      {
+        "heading": "Details",
+        "items": [
+          "details:e,plan:void 0,done:!1};n=r,et(At,t,r),Se(h,()=>{let{plan:c}=r;r.done=!0,r.plan=void 0,Oe(At,t),c?.()},0)}let o=K(t);for(let r=0;r<o.length;r+=1){let c=o[r],i=O(c);if(i===\"button\"||i===\"input\"){et(ve,c,n);return}}},Ft=(t,e)=>{if(e&&at(t))return;let n=pe(t),o=vt(t);if(!o||n===\"auxclick\"&&o.button!==1)return;n===\"click\"&&Ae(t,o);let r=Io(t);!r||!C(U(r.href,pt(g)))||De(t,n,Ho(r.node,n,o))},ot=(t,e,n,o)=>(e?T(e,n):null)??T(t,o),Ht=(t,e)=>A(ot(t,e,\"formmethod\",\"method\")??\"\"),Uo=(t,e,n)=>lt(ot(t,e,\"formtarget\",\"target\")??Ce(),n),Ut=(t,e)=>{let n=ot(t,e,\"formaction\",\"action\");return n?U(n,pt(g)):U(oo(g))},Fe=(t,e)=>{let n=Ht(t,e);if(n===\"post\"||n===\"dialog\")return;let o=Ut(t,e);return o&&(o.protocol===\"https:\"||o.protocol===\"http:\")?o:void 0},He=(t,e)=>{if(Ht(t,e)!==\"post\")return;let n=Ut(t,e);return n&&(n.protocol===\"https:\"||n.protocol===\"http:\")?n:void 0},Ue=(t,e)=>{let n=Fe(t,e);if(C(n))return n;let o=Pt?He(t,e):void 0;return C(o)?o:void 0},We=(t,e)=>{if((e&&(O(e)===\"button\"?de:ye)(e))===t)try{return new ce(t,e)}catch{}return new ce(t)},Wt=t=>{let e=\"\",n=0;for(let o=0;o<t.length;o+=1){let r=Te(t,o);(r===13||r===10)&&(e+=`${B(t,n,o)}\\r",
+          "`,r===13&&Te(t,o+1)===10&&(o+=1),n=o+1)}return n===0?t:e+B(t,n)},Wo=t=>{try{return Wt($n(t))}catch{return\"\"}},$o=(t,e,n)=>{let o;try{o=We(t,e)}catch{return}try{let r=new P(n.href),c=new Dn;return le(o,(i,d)=>{Wn(c,Wt(d),typeof i==\"string\"?Wt(i):Wo(i))}),Ln(r,`?${Un(c)}`),U(bt(r))??n}catch{return n}},jo=(t,e)=>{let n=[],o=!0;try{le(We(t,e),(r,c)=>{typeof r!=\"string\"&&!j&&(o=!1),tt(n,[c,r])})}catch{return}return o?n:void 0},Ko=(t,e)=>{let n;if(typeof e!=\"string\"){n=Z(g,\"input\");let o=new j;Fn(vn(o),e),I(n,\"type\",\"file\"),Hn(n,An(o))}else e!==\"UTF-8\"&&A(t)===\"_charset_\"?(n=Z(g,\"textarea\"),mo(n,e)):(n=Z(g,\"input\"),I(n,\"type\",\"hidden\"),I(n,\"value\",e));return I(n,\"name\",t),n},$t=null,Bo=(t,e)=>{let n=Z(g,\"form\");for(let o=0;o<t.length;o+=2)t[o+1]!==null&&I(n,t[o],t[o+1]);for(let o=0;o<e.length;o+=1)Ot(n,Ko(e[o][0],e[o][1]));$t=n;try{Ot(ro(g),n),_e(n)}finally{$t=null,Qn(n)}},qo=t=>{if(!(!t||O(t)===\"input\"&&A(T(t,\"type\")??\"\")===\"image\"))return T(t,\"value\")??void 0},zo=t=>{ue(t)===$t&&ae(t)},$e=(t,e,n)=>{if(!Q(t))return G;if(Ht(t,e)===\"dialog\"){let l=Ee&&go(t,\"dialog\"),f=qo(e);return{__proto__:null,go:()=>(l&&Ee(l,f),!1)}}let r=Fe(t,e),c=Uo(t,e,n);if(C(r)){let l={target:yt?\"\":c,noReferrer:Et(T(t,\"rel\"),null,nt()),replaces:!1},f=$o(t,e,r);return f&&Q(t)?{__proto__:null,here:l.target===\"\",go:()=>(z(f,\"submit\",l),l.target===\"\")}:G}let i=Pt?He(t,e):void 0;if(C(i)){let l={target:yt?\"\":c,noReferrer:Et(T(t,\"rel\"),null,nt()),replaces:!1};return Q(t)?{__proto__:null,here:l.target===\"\",go:()=>(z(i,\"submit\",l),l.target===\"\")}:G}let d=Ut(t,e);if(!d)return G;let y=[\"action\",d.href,\"method\",ot(t,e,\"formmethod\",\"method\"),\"enctype\",ot(t,e,\"formenctype\",\"enctype\"),\"target\",c||\"_self\",\"accept-charset\",T(t,\"accept-charset\"),\"rel\",T(t,\"rel\")],s=jo(t,e);return s&&Q(t)?{__proto__:null,go:()=>(Bo(y,s),c===\"\")}:G},Go=(t,e,n)=>({__proto__:null,plan:()=>$e(t,e,n)}),je=new F,jt=t=>{if(!t.isTrusted)return;let e=H(je,t);if(e){e();return}let n=ue(t);if(O(n)!==\"form\"||ut(n)!==g)return;let o=fe?fe(t):null;if(!Ue(n,o))return;let r=o?H(ve,o):void 0,c=r&&!r.done?r:void 0;De(t,\"submit\",Go(n,o,c?.details??wt),c,je)},Y=t=>{try{return so(t)}catch{return null}},Yo=t=>{try{return co(t)}catch{try{return lo(t)}catch{return null}}},Xo=(t,e,n)=>{let o=Yo(t);if(o)return o;let r=L(t);return r===null&&(n||t!==e)?Y(t):r},Kt=t=>{try{return O(t)!==\"fieldset\"&&uo(t,\":disabled\")}catch{return!1}},Vo=t=>{try{let e=O(t);if(e===\"summary\"){let o=L(t);return O(o)===\"details\"&&po(o,\":scope > summary\")===t}if(e===\"button\"){let o=ao(t);return(o===\"submit\"||o===\"reset\")&&de(t)!==null&&!Kt(t)}let n=e===\"input\"?io(t):\"\";return n===\"submit\"||n===\"image\"||n===\"reset\"?ye(t)!==null&&!Kt(t):n===\"checkbox\"||n===\"radio\"||n===\"file\"||n===\"color\"}catch{return!1}},Jo=(t,e,n)=>{let o,r;try{o=ut(t),r=ft(t)}catch{return}if(!(o!==g||(n?ft(t,Yr):r)===g))for(let c=t;c!==null;){let i=O(c);if(i===\"a\"||i===\"area\")return i===\"a\"||Q(c)?c:void 0;if(!e||Vo(c))return;c=Xo(c,r,n)}},Ke=t=>{t.here?Dt(t.go):t.go()},Be=(t,e,n,o)=>{let r=Jo(t,e,n);return!r||!C(Ie(r))?!1:(Ke(Le(r,\"click\",o)),!0)},Qo=t=>{if(at(t))return;let e=vt(t);e&&Ae(t,e)},qe=t=>{Y(t)!==null&&(x(t,\"submit\",jt,!0),x(t,\"click\",Qo,!0))},Bt=t=>{try{for(let e=ft(t);Y(e)!==null;e=ft(Y(e)))qe(e)}catch{}},Zo=t=>{try{return L(t)===null}catch{return!1}},mt=t=>{let e=K(t);for(let n=0;n<e.length;n+=1)Zo(e[n])&&qe(e[n])},tr=t=>{try{return ut(K(t)[0])===g}catch{return!1}},ze=t=>{tr(t)&&(mt(t),Ft(t,!0))},Ge=HTMLFormElement.prototype.requestSubmit;typeof Ge==\"function\"&&(HTMLFormElement.prototype.requestSubmit={requestSubmit(...t){return Bt(this),k(Ge,this,t)}}.requestSubmit);let er=t=>{try{return pe(t)}catch{return}};HTMLElement.prototype.click={click(){Bt(this),(Kt(this)||!Be(this,!0,!0,wt))&&ge(this)}}.click,EventTarget.prototype.dispatchEvent={dispatchEvent(t){if(er(t)===\"click\"&&(Bt(this),!at(t))){let e=vt(t);if(e&&Be(this,fo(t),yo(t),e))return!0}return ho(this,t)}}.dispatchEvent,HTMLFormElement.prototype.submit={submit(){let t=O(this)===\"form\"&&ut(this)===g&&Ue(this,null)?$e(this,null,wt):void 0;if(t){Ke(t);return}_e(this)}}.submit;let nr=t=>{let e=R(Xr,t);return e!==null&&R(Vr,e[1]??\"\")!==null};m.windowOpen===\"enforce\"&&(h.open={open(t,e,n){let o=t===void 0?\"\":`${t}`,r=e===void 0?\"_blank\":`${e}`,c=n===void 0?\"\":`${n}`,i=U(o,pt(g));if(!C(i))return we(h,o,r,c);let d={target:yt?\"\":lt(r||\"_blank\",wt),noReferrer:nr(c)||nt(),replaces:!1};return d.target===\"\"?Dt(()=>z(i,\"navigate\",d)):z(i,\"navigate\",d),null}}.open);let or=p(Element.prototype.attachShadow),rr=u(ShadowRoot.prototype,\"mode\"),rt=(t,e)=>{let n=Object.getOwnPropertyDescriptor(t,e);return n?.get?p(n.get):void 0},qt=rt(ShadowRoot.prototype,\"clonable\"),Ye=rt(ShadowRoot.prototype,\"delegatesFocus\"),Xe=rt(ShadowRoot.prototype,\"serializable\"),Ve=rt(ShadowRoot.prototype,\"slotAssignment\"),Je=rt(ShadowRoot.prototype,\"customElementRegistry\"),sr=h.customElements,cr=Boolean,lr=Node.prototype.cloneNode,ir=Document.prototype.importNode,Qe=HTMLElement.prototype.attachInternals,X=u(Node.prototype,\"firstChild\"),ar=u(Node.prototype,\"lastChild\"),gt=u(Node.prototype,\"nextSibling\"),pr=p(Node.prototype.contains),Ze=u(Node.prototype,\"nodeName\"),ur=u(Element.prototype,\"shadowRoot\"),tn=u(HTMLTemplateElement.prototype,\"content\"),fr=p(Element.prototype.matches),zt=t=>{try{return ur(t)}catch{return null}},en=t=>O(t)===\"template\"&&J(t)===xn,dr=t=>{try{return!fr(t,\":defined\")}catch{return!1}},yr=t=>{let e={__proto__:null,mode:\"closed\",clonable:!0};if(Ye&&(e.delegatesFocus=Ye(t)),Xe&&(e.serializable=Xe(t)),Ve&&(e.slotAssignment=Ve(t)),Je){let n=Je(t);n!==sr&&(e.customElementRegistry=n)}return e},Gt=new F,nn=new Ct,Yt=!1,W,Xt=new Ct,on=(t,e)=>{let n=e,o=!1;if(qt&&e!==null&&(typeof e==\"object\"||typeof e==\"function\")){let c=`${e.mode}`,i=cr(e.clonable);o=i&&c===\"closed\",n={__proto__:e,mode:c,clonable:i&&!o}}let r=or(t,n);return x(r,\"submit\",jt,!0),rr(r)===\"closed\"&&(x(r,\"click\",ze,!0),x(r,\"auxclick\",ze,!0),x(r,\"focusin\",mt,!0)),o&&(et(Gt,t,r),Mt(nn,r),Yt=!0),r},rn=(t,e,n)=>{let o;try{o=on(e,yr(t))}catch{return}for(let r=X(t);r;r=gt(r))Ot(o,n(r))},sn=(t,e,n,o=X(t))=>{for(let r=o,c=X(e);r&&c;)n(r,c),r=gt(r),c=gt(c)},hr=(t,e,n)=>{let o={__proto__:null},r=0;for(let i=t,d=L(i)||Y(i);d;i=d,d=L(i)||Y(i))o[r]=i,r+=1;let c=e;for(;c&&r>0;){r-=1;let i=o[r],d=L(i),y=null;d?n(c,d,(s,l)=>{l===i&&(y=s)}):y=zt(c),c=y}return c},cn=t=>{if(!W||!dr(t)||dt(Xt,t))return;let e=hr(t,W.source,W.pairs),n=e&&H(Gt,e);n&&O(t)===Nt(e)&&J(t)===J(e)&&(Mt(Xt,t),rn(n,t,W.cloneChild))},mr={attachShadow(t){return cn(this),on(this,t)}}.attachShadow;if(Element.prototype.attachShadow=mr,Qe&&(HTMLElement.prototype.attachInternals={attachInternals(...t){return cn(this),k(Qe,this,t)}}.attachInternals),qt){let{configurable:t,enumerable:e}=Object.getOwnPropertyDescriptor(ShadowRoot.prototype,\"clonable\");be(ShadowRoot.prototype,\"clonable\",{__proto__:null,configurable:t,enumerable:e,get:Object.getOwnPropertyDescriptor({get clonable(){return dt(nn,this)||qt(this)}},\"clonable\").get})}let gr=(t,e,n,o,r)=>{let c={__proto__:null},i=0,d=(y,s)=>{c[i]=y,c[i+1]=s,i+=2};for(r?d(t,e):o(t,e,d);i>0;){i-=2;let y=c[i],s=c[i+1];if(Ze(y)===Ze(s)){let l=H(Gt,y);l&&!dt(Xt,s)&&rn(l,s,n),o(y,s,d),en(y)&&en(s)&&d(tn(y),tn(s));let f=zt(y),a=zt(s);f&&a&&d(f,a)}}},Vt=(t,e,n,o,r,c=sn,i=!0)=>{if(!Yt)return k(t,e,n);let d=W;W={__proto__:null,source:o,cloneChild:r,pairs:c};let y;try{y=k(t,e,n)}finally{W=d}return gr(o,y,r,c,i),y},Jt={cloneNode(...t){return Vt(lr,this,t,this,e=>k(Jt,e,[!0]))}}.cloneNode;Node.prototype.cloneNode=Jt;let ln={importNode(...t){return Vt(ir,this,t,t[0],e=>k(ln,this,[e,!0]))}}.importNode;Document.prototype.importNode=ln;let _r=u(Range.prototype,\"startContainer\"),Er=u(Range.prototype,\"startOffset\"),wr=u(Range.prototype,\"endContainer\"),Tr=u(Range.prototype,\"commonAncestorContainer\"),Rr=Range.prototype.cloneContents,Sr=Range.prototype.extractContents,an=(t,e)=>{if(t===e||!pr(t,e))return null;let n=e;for(;L(n)!==t;)n=L(n);return n},br=(t,e)=>{let n=X(t);for(let o=e;n&&o>0;o-=1)n=gt(n);return n},pn=(t,e,n,o)=>{if(!Yt)return k(t,e,n);let r=_r(e),c=Er(e),i=wr(e),d=(y,s,l)=>{let f=an(y,r),a=an(y,i);if(o&&(f||a||y===r||y===i)){let E=X(s),_=ar(s);f&&E&&l(f,E),a&&_&&l(a,_);return}sn(y,s,l,y===r?br(y,c):f??X(y))};return Vt(t,e,n,Tr(e),y=>k(Jt,y,[!0]),d,!1)};Range.prototype.cloneContents={cloneContents(...t){return pn(Rr,this,t,!1)}}.cloneContents,Range.prototype.extractContents={extractContents(...t){return pn(Sr,this,t,!0)}}.extractContents;let Or=typeof TrustedHTML==\"function\"?p(TrustedHTML.prototype.toString):void 0,Nr=h.trustedTypes,xr=typeof TrustedTypePolicyFactory==\"function\"?p(TrustedTypePolicyFactory.prototype.createPolicy):void 0,kr=typeof TrustedTypePolicy==\"function\"?p(TrustedTypePolicy.prototype.createHTML):void 0,st,Qt,Cr=t=>{if(st===void 0)try{st=xr(Nr,Qr,{__proto__:null,createHTML:e=>{if(e!==Qt)throw new TypeError(\"The exit interstitial policy makes only the markup that the guard opened.\");return e}})}catch{st=null}if(st){Qt=t;try{return kr(st,t)}catch{return}finally{Qt=void 0}}},un=(t,e)=>Jr[t]===!0||e&&t===\"noscript\",Mr=t=>{let e=\"\",n=0;Rt.lastIndex=0;for(let o=R(Rt,t);o;o=R(Rt,t)){let r=o[1]?Re(o[1],16):Re(o[2],10);e+=`${B(t,n,o.index)}${r<128?Ro(r):\"\\uFFFD\"}`,n=Rt.lastIndex}return A(e+B(t,n))===\"closed\"},Pr=(t,e,n)=>{if(n===\"script\"){let o=0;Tt.lastIndex=e;for(let r=R(Tt,t);r;r=R(Tt,t))if(r[1]===\"/\"){if(o<2)return r.index;o=1}else r[1]===\"\"?o=o===1?2:o:r[0]===\"-->\"?o=0:(o=o||1,Tt.lastIndex=r.index+2)}else if(n!==\"plaintext\"){se.lastIndex=e;for(let o=R(se,t);o;o=R(se,t))if(A(o[1])===n)return o.index}return-1},Ir=(t,e,n)=>{let o=!0,r;try{r=Or(t)}catch{o=!1,r=`${t}`}let c={__proto__:null},i=!1,d=(_,b)=>{let w=!b;$.lastIndex=_;for(let D=R($,r);D;D=R($,r)){if(D[2])return $.lastIndex;if(!w&&A(D[3])===\"shadowrootmode\"){w=!0;let te=D[4]??D[5]??D[6];if(te!==void 0&&Mr(te)){let mn=r[$.lastIndex-1],gn=D[6]===void 0&&(mn==='\"'||mn===\"'\")?$.lastIndex-1:$.lastIndex;c[gn-te.length]=gn,i=!0}}}return-1},y=un(e,n)?0:-1,s=y===0||kn[e]?-1:0,l;for(;s>=0;){l&&(s=Pr(r,s,l),l=void 0),ne.lastIndex=s;let _=s<0?null:R(ne,r);if(!_)break;if(s=ne.lastIndex,_[1])r[s]===\">\"?s+=1:r[s]===\"-\"&&r[s+1]===\">\"?s+=2:(oe.lastIndex=s,s=R(oe,r)?oe.lastIndex:-1);else if(_[2])re.lastIndex=s,s=R(re,r)?re.lastIndex:-1;else{let b=A(_[4]),w=_[3]===\"\";if(s=d(s,w&&b===\"template\"),w&&un(b,n)){y=s;break}l=w&&kn[b]?b:void 0}}if(y>=0){it.lastIndex=y;for(let _=R(it,r);_;_=R(it,r))d(it.lastIndex-1,!0),it.lastIndex=_.index+1}if(!i)return o?t:r;let f=\"\",a=0;for(St.lastIndex=0;R(St,r);){let _=c[St.lastIndex];_!==void 0&&(f+=`${B(r,a,St.lastIndex)}open`,a=_)}let E=f+B(r,a);return o?Cr(E)??t:E},Lr=t=>{try{return J(t)===xn?Nt(t):\"svg\"}catch{return}},Dr=[[Element.prototype,\"setHTMLUnsafe\",!0],[ShadowRoot.prototype,\"setHTMLUnsafe\",!0],[Document,\"parseHTMLUnsafe\",!1],[Element.prototype,\"setHTML\",!0],[ShadowRoot.prototype,\"setHTML\",!0],[Document,\"parseHTML\",!1]];for(let[t,e,n]of Dr){let o=t[e];typeof o==\"function\"&&(t[e]={[e](...r){return r.length>0&&(r[0]=Ir(r[0],Lr(this),n)),k(o,this,r)}}[e])}let _t=()=>{S&&x(S,\"navigate\",Po,!0),q(h,\"click\",Ft,!0),q(h,\"auxclick\",Ft,!0),q(h,\"submit\",jt,!0),q(h,\"formdata\",zo,!0),q(h,\"click\",mt,!0),q(h,\"focusin\",mt,!0)};_t();let N=Reflect.apply,vr=Document.prototype.open,Zt=Document.prototype.write,Ar=Document.prototype.writeln,V=h.trustedTypes,fn=V?.emptyHTML??\"\",dn=g.implementation.createDocument(null,null,null),Fr=u(DOMException.prototype,\"name\"),yn=t=>{try{return Fr(t)===\"InvalidStateError\"}catch{return!1}},Hr=(t,e,n)=>{try{N(e,dn,n)}catch(o){if(!yn(o))throw o}try{N(Zt,t,[fn])}finally{_t()}return N(e,t,n)},Ur=()=>{let t=Reflect.get,e=Proxy,n=typeof V?.isHTML==\"function\"?p(V.isHTML):void 0,o=s=>{let l=[];for(let f=0;f<s.length;f+=1){let a=s[f];tt(l,n&&n(V,a)?a:`${a}`)}return l},r,c=(s,l)=>{if(s.length!==l.length)return!1;for(let f=0;f<s.length;f+=1)if(s[f]!==l[f])return!1;return!0},i=s=>(...l)=>{let f=r;if(r=void 0,f?.replays)return c(f.args,l)?f.value:N(s,void 0,l);if(!f)return N(s,void 0,l);try{let a=N(s,void 0,l);f.value=a==null?a:`${a}`}catch(a){throw f.threw=!0,a}return f.args=l,f.value},d=s=>s===null||typeof s!=\"object\"&&typeof s!=\"function\"?s:new e({__proto__:null},{__proto__:null,get(l,f){let a=t(s,f);return f===\"createHTML\"&&typeof a==\"function\"?i(a):a}}),y=h.TrustedTypePolicyFactory;if(V&&typeof y==\"function\"){let s=y.prototype,l=s.createPolicy,f={createPolicy(...a){if(this!==V||a.length===0)return N(l,this,a);let E=`${a[0]}`,_=a.length>1?a[1]:void 0;return N(l,this,[E,E===\"default\"?d(_):_])}};Object.defineProperty(s,\"createPolicy\",{...Object.getOwnPropertyDescriptor(s,\"createPolicy\"),value:f.createPolicy})}return(s,l,f)=>{let a=o(f),E={__proto__:null,replays:!1,threw:!1,args:void 0,value:void 0};r=E;try{N(l,dn,a)}catch(_){if(E.threw||!yn(_))throw _}finally{r=void 0}try{N(Zt,s,[fn])}finally{_t()}E.args&&(E.replays=!0,r=E);try{return N(l,s,a)}finally{r=void 0}}},hn=m.writeOnce===!0?Ur():Hr,Wr={open(...t){try{return N(vr,this,t)}finally{_t()}},write(...t){return hn(this,Zt,t)},writeln(...t){return hn(this,Ar,t)}};for(let t of[\"open\",\"write\",\"writeln\"])Object.defineProperty(Document.prototype,t,{...Object.getOwnPropertyDescriptor(Document.prototype,t),value:Wr[t]})}Cn({\"site\":\"yogi-bare.co.uk\",\"exitPath\":\"\\/url\"});})();",
+          "//# sourceURL=exit-interstitial.js",
+          "</script>",
+          "<meta charset=\"UTF-8\">",
+          "<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">",
+          "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"theme-color\" content=\"#5b1d10\">",
+          "<link rel=\"canonical\" href=\"https://www.yogi-bare.co.uk/products/non-slip-grip-yoga-mat-desert-rose\">",
+          "<!-- ======================= Broadcast Theme V8.1.0 ========================= -->",
+          "<link rel=\"icon\" type=\"image/png\" href=\"//www.yogi-bare.co.uk/cdn/shop/files/yogibare_logos_star-01_-_Copy.png?crop=center&height=32&v=1691682626&width=32\">",
+          "<link rel=\"preconnect\" href=\"https://fonts.shopifycdn.com\" crossorigin><!-- Title and description ================================================ -->",
+          "<title>",
+          "Shop Yogi Bare Desert Rose Non Slip Ultra Grip Yoga Mat",
+          "</title>",
+          "<meta name=\"description\" content=\"Shop the Yogi Bare Desert Rose Yoga Mat pairs an ultra grip non slip surface with 4 mm of joint supportive cushioning and alignment markings to guide your practice.\">",
+          "<meta property=\"og:site_name\" content=\"Yogi Bare\">",
+          "<meta property=\"og:url\" content=\"https://www.yogi-bare.co.uk/products/non-slip-grip-yoga-mat-desert-rose\">",
+          "<meta property=\"og:title\" content=\"Shop Yogi Bare Desert Rose Non Slip Ultra Grip Yoga Mat\">",
+          "<meta property=\"og:type\" content=\"product\">",
+          "<meta property=\"og:description\" content=\"Shop the Yogi Bare Desert Rose Yoga Mat pairs an ultra grip non slip surface with 4 mm of joint supportive cushioning and alignment markings to guide your practice.\"><meta property=\"og:image\" content=\"http://www.yogi-bare.co.uk/cdn/shop/files/Desert_Rose_Website_ships_from.jpg?v=1797438817\">",
+          "<meta property=\"og:image:secure_url\" content=\"https://www.yogi-bare.co.uk/cdn/shop/files/Desert_Rose_Website_ships_from.jpg?v=1797438817\">",
+          "<meta property=\"og:image:width\" content=\"1920\">",
+          "<meta property=\"og:image:height\" content=\"1920\"><meta property=\"og:price:amount\" content=\"70.00\">",
+          "<meta property=\"og:price:currency\" content=\"USD\"><meta name=\"twitter:card\" content=\"summary_large_image\">",
+          "<meta name=\"twitter:title\" content=\"Shop Yogi Bare Desert Rose Non Slip Ultra Grip Yoga Mat\">",
+          "<meta name=\"twitter:description\" content=\"Shop the Yogi Bare Desert Rose Yoga Mat pairs an ultra grip non slip surface with 4 mm of joint supportive cushioning and alignment markings to guide your practice.\">",
+          "<!-- CSS ================================================================== -->",
+          "<link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/figtree/figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n5.ad5b4b72b59a00358afc706450c864c3c8323842.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/libre_caslon_text/librecaslontext_i4.6006c7d91a651dda74488d42fbeedf5e4d6b59ef.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2\" type=\"font/woff2\" crossorigin><link href=\"//www.yogi-bare.co.uk/cdn/shop/t/116/assets/theme.css?v=16727466340529793661794842448\" rel=\"stylesheet\" type=\"text/css\" media=\"all\" />",
+          "<!-- Theme Javascript ============================================================== -->",
+          "<!-- Shopify app scripts =========================================================== -->"
+        ],
+        "confidence": 0.8500000000000001
+      }
+    ],
+    "shopifyId": 7911519322250,
+    "shopifyHandle": "non-slip-grip-yoga-mat-desert-rose",
+    "shopifyVendor": "Yogi Bare",
+    "shopifyProductType": "Yoga Mat",
+    "shopifyTags": [
+      "_Bestseller",
+      "LIVE",
+      "Mat",
+      "review-non-slip-mat",
+      "Ships From",
+      "wholesale"
+    ],
+    "shopifyCreatedAt": "2024-02-27T10:55:45+00:00",
+    "shopifyPublishedAt": "2024-12-05T13:39:25+00:00",
+    "shopifyUpdatedAt": "2026-12-30T23:53:07+00:00",
+    "variantsCount": 1,
+    "minPrice": 70,
+    "maxPrice": 70,
+    "variantPriceValues": [
+      70
+    ],
+    "priceCurrency": "USD",
+    "minGrams": 2300,
+    "maxGrams": 2300,
+    "variantGramsValues": [
+      2300
+    ],
+    "variantGramsZeroOrMissingCount": 0,
+    "variantGramsCoverage": 1,
+    "variantGramsAllZeroOrMissing": false,
+    "isAvailable": false,
+    "thicknessMmMin": 4,
+    "thicknessMmMax": 4,
+    "thicknessMmx10Values": [
+      40
+    ],
+    "shopifyOptions": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Desert_Rose_Website_ships_from.jpg?v=1797438817",
+        "width": 1920,
+        "height": 1920,
+        "position": 1
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Yogi_Bare_EverGrip_Desert_Rose_in_empty_room.jpg?v=1784813424",
+        "width": 1024,
+        "height": 768,
+        "position": 2
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Capture_YogiBare_LoganHouse_Campaign0869copy.jpg?v=1767817291",
+        "width": 768,
+        "height": 1024,
+        "position": 3
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Desert_Rose_Website_3.jpg?v=1767817291",
+        "width": 1920,
+        "height": 1920,
+        "position": 4
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Desert_rose_rolled_mat_on_soft_grey-2.png?v=1794564126",
+        "width": 1122,
+        "height": 1402,
+        "position": 5
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Desert_Rose_Website_4.jpg?v=1767817291",
+        "width": 1920,
+        "height": 1920,
+        "position": 6
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Capture_YogiBare_LoganHouse_Campaign0804copy.jpg?v=1767817291",
+        "width": 768,
+        "height": 1024,
+        "position": 7
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Rose_pink_rolled_mat-1.png?v=1794564126",
+        "width": 1121,
+        "height": 1403,
+        "position": 8
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Desert_Rose_Website_1v2_copy.jpg?v=1759411395",
+        "width": 1920,
+        "height": 1920,
+        "position": 9
+      }
+    ]
+  },
+  {
+    "brandId": "",
+    "brandSlug": "yogibare",
+    "name": "Wild Forest Paws Yoga Mat",
+    "slug": "yogibare-the-original-paws-sticky-grip-yoga-mat-wild-forest",
+    "titleOriginal": "Wild Forest Paws Yoga Mat",
+    "seriesKey": "yogibare:bare-paws-original",
+    "seriesName": "Bare Paws (The Original)",
+    "seriesConfidence": 0.95,
+    "seriesVersion": "series-manual-v1",
+    "description": "Our original yoga mat, with a sticky surface that helps keep hands and feet in place. For the flows you know by heart and the poses you’re still figuring out.",
+    "thickness": {
+      "value": 4,
+      "unit": "mm",
+      "source": "description",
+      "originalText": "4 mm"
+    },
+    "texture": "Grippy",
+    "textures": [
+      "Grippy"
+    ],
+    "textureSource": "description",
+    "textureConfidence": 0.65,
+    "features": [
+      "Eco-Friendly",
+      "Non-Slip",
+      "Alignment Marks"
+    ],
+    "productPageSections": [
+      {
+        "heading": "Details",
+        "items": [
+          "details:e,plan:void 0,done:!1};n=r,et(At,t,r),Se(h,()=>{let{plan:c}=r;r.done=!0,r.plan=void 0,Oe(At,t),c?.()},0)}let o=K(t);for(let r=0;r<o.length;r+=1){let c=o[r],i=O(c);if(i===\"button\"||i===\"input\"){et(ve,c,n);return}}},Ft=(t,e)=>{if(e&&at(t))return;let n=pe(t),o=vt(t);if(!o||n===\"auxclick\"&&o.button!==1)return;n===\"click\"&&Ae(t,o);let r=Io(t);!r||!C(U(r.href,pt(g)))||De(t,n,Ho(r.node,n,o))},ot=(t,e,n,o)=>(e?T(e,n):null)??T(t,o),Ht=(t,e)=>A(ot(t,e,\"formmethod\",\"method\")??\"\"),Uo=(t,e,n)=>lt(ot(t,e,\"formtarget\",\"target\")??Ce(),n),Ut=(t,e)=>{let n=ot(t,e,\"formaction\",\"action\");return n?U(n,pt(g)):U(oo(g))},Fe=(t,e)=>{let n=Ht(t,e);if(n===\"post\"||n===\"dialog\")return;let o=Ut(t,e);return o&&(o.protocol===\"https:\"||o.protocol===\"http:\")?o:void 0},He=(t,e)=>{if(Ht(t,e)!==\"post\")return;let n=Ut(t,e);return n&&(n.protocol===\"https:\"||n.protocol===\"http:\")?n:void 0},Ue=(t,e)=>{let n=Fe(t,e);if(C(n))return n;let o=Pt?He(t,e):void 0;return C(o)?o:void 0},We=(t,e)=>{if((e&&(O(e)===\"button\"?de:ye)(e))===t)try{return new ce(t,e)}catch{}return new ce(t)},Wt=t=>{let e=\"\",n=0;for(let o=0;o<t.length;o+=1){let r=Te(t,o);(r===13||r===10)&&(e+=`${B(t,n,o)}\\r",
+          "`,r===13&&Te(t,o+1)===10&&(o+=1),n=o+1)}return n===0?t:e+B(t,n)},Wo=t=>{try{return Wt($n(t))}catch{return\"\"}},$o=(t,e,n)=>{let o;try{o=We(t,e)}catch{return}try{let r=new P(n.href),c=new Dn;return le(o,(i,d)=>{Wn(c,Wt(d),typeof i==\"string\"?Wt(i):Wo(i))}),Ln(r,`?${Un(c)}`),U(bt(r))??n}catch{return n}},jo=(t,e)=>{let n=[],o=!0;try{le(We(t,e),(r,c)=>{typeof r!=\"string\"&&!j&&(o=!1),tt(n,[c,r])})}catch{return}return o?n:void 0},Ko=(t,e)=>{let n;if(typeof e!=\"string\"){n=Z(g,\"input\");let o=new j;Fn(vn(o),e),I(n,\"type\",\"file\"),Hn(n,An(o))}else e!==\"UTF-8\"&&A(t)===\"_charset_\"?(n=Z(g,\"textarea\"),mo(n,e)):(n=Z(g,\"input\"),I(n,\"type\",\"hidden\"),I(n,\"value\",e));return I(n,\"name\",t),n},$t=null,Bo=(t,e)=>{let n=Z(g,\"form\");for(let o=0;o<t.length;o+=2)t[o+1]!==null&&I(n,t[o],t[o+1]);for(let o=0;o<e.length;o+=1)Ot(n,Ko(e[o][0],e[o][1]));$t=n;try{Ot(ro(g),n),_e(n)}finally{$t=null,Qn(n)}},qo=t=>{if(!(!t||O(t)===\"input\"&&A(T(t,\"type\")??\"\")===\"image\"))return T(t,\"value\")??void 0},zo=t=>{ue(t)===$t&&ae(t)},$e=(t,e,n)=>{if(!Q(t))return G;if(Ht(t,e)===\"dialog\"){let l=Ee&&go(t,\"dialog\"),f=qo(e);return{__proto__:null,go:()=>(l&&Ee(l,f),!1)}}let r=Fe(t,e),c=Uo(t,e,n);if(C(r)){let l={target:yt?\"\":c,noReferrer:Et(T(t,\"rel\"),null,nt()),replaces:!1},f=$o(t,e,r);return f&&Q(t)?{__proto__:null,here:l.target===\"\",go:()=>(z(f,\"submit\",l),l.target===\"\")}:G}let i=Pt?He(t,e):void 0;if(C(i)){let l={target:yt?\"\":c,noReferrer:Et(T(t,\"rel\"),null,nt()),replaces:!1};return Q(t)?{__proto__:null,here:l.target===\"\",go:()=>(z(i,\"submit\",l),l.target===\"\")}:G}let d=Ut(t,e);if(!d)return G;let y=[\"action\",d.href,\"method\",ot(t,e,\"formmethod\",\"method\"),\"enctype\",ot(t,e,\"formenctype\",\"enctype\"),\"target\",c||\"_self\",\"accept-charset\",T(t,\"accept-charset\"),\"rel\",T(t,\"rel\")],s=jo(t,e);return s&&Q(t)?{__proto__:null,go:()=>(Bo(y,s),c===\"\")}:G},Go=(t,e,n)=>({__proto__:null,plan:()=>$e(t,e,n)}),je=new F,jt=t=>{if(!t.isTrusted)return;let e=H(je,t);if(e){e();return}let n=ue(t);if(O(n)!==\"form\"||ut(n)!==g)return;let o=fe?fe(t):null;if(!Ue(n,o))return;let r=o?H(ve,o):void 0,c=r&&!r.done?r:void 0;De(t,\"submit\",Go(n,o,c?.details??wt),c,je)},Y=t=>{try{return so(t)}catch{return null}},Yo=t=>{try{return co(t)}catch{try{return lo(t)}catch{return null}}},Xo=(t,e,n)=>{let o=Yo(t);if(o)return o;let r=L(t);return r===null&&(n||t!==e)?Y(t):r},Kt=t=>{try{return O(t)!==\"fieldset\"&&uo(t,\":disabled\")}catch{return!1}},Vo=t=>{try{let e=O(t);if(e===\"summary\"){let o=L(t);return O(o)===\"details\"&&po(o,\":scope > summary\")===t}if(e===\"button\"){let o=ao(t);return(o===\"submit\"||o===\"reset\")&&de(t)!==null&&!Kt(t)}let n=e===\"input\"?io(t):\"\";return n===\"submit\"||n===\"image\"||n===\"reset\"?ye(t)!==null&&!Kt(t):n===\"checkbox\"||n===\"radio\"||n===\"file\"||n===\"color\"}catch{return!1}},Jo=(t,e,n)=>{let o,r;try{o=ut(t),r=ft(t)}catch{return}if(!(o!==g||(n?ft(t,Yr):r)===g))for(let c=t;c!==null;){let i=O(c);if(i===\"a\"||i===\"area\")return i===\"a\"||Q(c)?c:void 0;if(!e||Vo(c))return;c=Xo(c,r,n)}},Ke=t=>{t.here?Dt(t.go):t.go()},Be=(t,e,n,o)=>{let r=Jo(t,e,n);return!r||!C(Ie(r))?!1:(Ke(Le(r,\"click\",o)),!0)},Qo=t=>{if(at(t))return;let e=vt(t);e&&Ae(t,e)},qe=t=>{Y(t)!==null&&(x(t,\"submit\",jt,!0),x(t,\"click\",Qo,!0))},Bt=t=>{try{for(let e=ft(t);Y(e)!==null;e=ft(Y(e)))qe(e)}catch{}},Zo=t=>{try{return L(t)===null}catch{return!1}},mt=t=>{let e=K(t);for(let n=0;n<e.length;n+=1)Zo(e[n])&&qe(e[n])},tr=t=>{try{return ut(K(t)[0])===g}catch{return!1}},ze=t=>{tr(t)&&(mt(t),Ft(t,!0))},Ge=HTMLFormElement.prototype.requestSubmit;typeof Ge==\"function\"&&(HTMLFormElement.prototype.requestSubmit={requestSubmit(...t){return Bt(this),k(Ge,this,t)}}.requestSubmit);let er=t=>{try{return pe(t)}catch{return}};HTMLElement.prototype.click={click(){Bt(this),(Kt(this)||!Be(this,!0,!0,wt))&&ge(this)}}.click,EventTarget.prototype.dispatchEvent={dispatchEvent(t){if(er(t)===\"click\"&&(Bt(this),!at(t))){let e=vt(t);if(e&&Be(this,fo(t),yo(t),e))return!0}return ho(this,t)}}.dispatchEvent,HTMLFormElement.prototype.submit={submit(){let t=O(this)===\"form\"&&ut(this)===g&&Ue(this,null)?$e(this,null,wt):void 0;if(t){Ke(t);return}_e(this)}}.submit;let nr=t=>{let e=R(Xr,t);return e!==null&&R(Vr,e[1]??\"\")!==null};m.windowOpen===\"enforce\"&&(h.open={open(t,e,n){let o=t===void 0?\"\":`${t}`,r=e===void 0?\"_blank\":`${e}`,c=n===void 0?\"\":`${n}`,i=U(o,pt(g));if(!C(i))return we(h,o,r,c);let d={target:yt?\"\":lt(r||\"_blank\",wt),noReferrer:nr(c)||nt(),replaces:!1};return d.target===\"\"?Dt(()=>z(i,\"navigate\",d)):z(i,\"navigate\",d),null}}.open);let or=p(Element.prototype.attachShadow),rr=u(ShadowRoot.prototype,\"mode\"),rt=(t,e)=>{let n=Object.getOwnPropertyDescriptor(t,e);return n?.get?p(n.get):void 0},qt=rt(ShadowRoot.prototype,\"clonable\"),Ye=rt(ShadowRoot.prototype,\"delegatesFocus\"),Xe=rt(ShadowRoot.prototype,\"serializable\"),Ve=rt(ShadowRoot.prototype,\"slotAssignment\"),Je=rt(ShadowRoot.prototype,\"customElementRegistry\"),sr=h.customElements,cr=Boolean,lr=Node.prototype.cloneNode,ir=Document.prototype.importNode,Qe=HTMLElement.prototype.attachInternals,X=u(Node.prototype,\"firstChild\"),ar=u(Node.prototype,\"lastChild\"),gt=u(Node.prototype,\"nextSibling\"),pr=p(Node.prototype.contains),Ze=u(Node.prototype,\"nodeName\"),ur=u(Element.prototype,\"shadowRoot\"),tn=u(HTMLTemplateElement.prototype,\"content\"),fr=p(Element.prototype.matches),zt=t=>{try{return ur(t)}catch{return null}},en=t=>O(t)===\"template\"&&J(t)===xn,dr=t=>{try{return!fr(t,\":defined\")}catch{return!1}},yr=t=>{let e={__proto__:null,mode:\"closed\",clonable:!0};if(Ye&&(e.delegatesFocus=Ye(t)),Xe&&(e.serializable=Xe(t)),Ve&&(e.slotAssignment=Ve(t)),Je){let n=Je(t);n!==sr&&(e.customElementRegistry=n)}return e},Gt=new F,nn=new Ct,Yt=!1,W,Xt=new Ct,on=(t,e)=>{let n=e,o=!1;if(qt&&e!==null&&(typeof e==\"object\"||typeof e==\"function\")){let c=`${e.mode}`,i=cr(e.clonable);o=i&&c===\"closed\",n={__proto__:e,mode:c,clonable:i&&!o}}let r=or(t,n);return x(r,\"submit\",jt,!0),rr(r)===\"closed\"&&(x(r,\"click\",ze,!0),x(r,\"auxclick\",ze,!0),x(r,\"focusin\",mt,!0)),o&&(et(Gt,t,r),Mt(nn,r),Yt=!0),r},rn=(t,e,n)=>{let o;try{o=on(e,yr(t))}catch{return}for(let r=X(t);r;r=gt(r))Ot(o,n(r))},sn=(t,e,n,o=X(t))=>{for(let r=o,c=X(e);r&&c;)n(r,c),r=gt(r),c=gt(c)},hr=(t,e,n)=>{let o={__proto__:null},r=0;for(let i=t,d=L(i)||Y(i);d;i=d,d=L(i)||Y(i))o[r]=i,r+=1;let c=e;for(;c&&r>0;){r-=1;let i=o[r],d=L(i),y=null;d?n(c,d,(s,l)=>{l===i&&(y=s)}):y=zt(c),c=y}return c},cn=t=>{if(!W||!dr(t)||dt(Xt,t))return;let e=hr(t,W.source,W.pairs),n=e&&H(Gt,e);n&&O(t)===Nt(e)&&J(t)===J(e)&&(Mt(Xt,t),rn(n,t,W.cloneChild))},mr={attachShadow(t){return cn(this),on(this,t)}}.attachShadow;if(Element.prototype.attachShadow=mr,Qe&&(HTMLElement.prototype.attachInternals={attachInternals(...t){return cn(this),k(Qe,this,t)}}.attachInternals),qt){let{configurable:t,enumerable:e}=Object.getOwnPropertyDescriptor(ShadowRoot.prototype,\"clonable\");be(ShadowRoot.prototype,\"clonable\",{__proto__:null,configurable:t,enumerable:e,get:Object.getOwnPropertyDescriptor({get clonable(){return dt(nn,this)||qt(this)}},\"clonable\").get})}let gr=(t,e,n,o,r)=>{let c={__proto__:null},i=0,d=(y,s)=>{c[i]=y,c[i+1]=s,i+=2};for(r?d(t,e):o(t,e,d);i>0;){i-=2;let y=c[i],s=c[i+1];if(Ze(y)===Ze(s)){let l=H(Gt,y);l&&!dt(Xt,s)&&rn(l,s,n),o(y,s,d),en(y)&&en(s)&&d(tn(y),tn(s));let f=zt(y),a=zt(s);f&&a&&d(f,a)}}},Vt=(t,e,n,o,r,c=sn,i=!0)=>{if(!Yt)return k(t,e,n);let d=W;W={__proto__:null,source:o,cloneChild:r,pairs:c};let y;try{y=k(t,e,n)}finally{W=d}return gr(o,y,r,c,i),y},Jt={cloneNode(...t){return Vt(lr,this,t,this,e=>k(Jt,e,[!0]))}}.cloneNode;Node.prototype.cloneNode=Jt;let ln={importNode(...t){return Vt(ir,this,t,t[0],e=>k(ln,this,[e,!0]))}}.importNode;Document.prototype.importNode=ln;let _r=u(Range.prototype,\"startContainer\"),Er=u(Range.prototype,\"startOffset\"),wr=u(Range.prototype,\"endContainer\"),Tr=u(Range.prototype,\"commonAncestorContainer\"),Rr=Range.prototype.cloneContents,Sr=Range.prototype.extractContents,an=(t,e)=>{if(t===e||!pr(t,e))return null;let n=e;for(;L(n)!==t;)n=L(n);return n},br=(t,e)=>{let n=X(t);for(let o=e;n&&o>0;o-=1)n=gt(n);return n},pn=(t,e,n,o)=>{if(!Yt)return k(t,e,n);let r=_r(e),c=Er(e),i=wr(e),d=(y,s,l)=>{let f=an(y,r),a=an(y,i);if(o&&(f||a||y===r||y===i)){let E=X(s),_=ar(s);f&&E&&l(f,E),a&&_&&l(a,_);return}sn(y,s,l,y===r?br(y,c):f??X(y))};return Vt(t,e,n,Tr(e),y=>k(Jt,y,[!0]),d,!1)};Range.prototype.cloneContents={cloneContents(...t){return pn(Rr,this,t,!1)}}.cloneContents,Range.prototype.extractContents={extractContents(...t){return pn(Sr,this,t,!0)}}.extractContents;let Or=typeof TrustedHTML==\"function\"?p(TrustedHTML.prototype.toString):void 0,Nr=h.trustedTypes,xr=typeof TrustedTypePolicyFactory==\"function\"?p(TrustedTypePolicyFactory.prototype.createPolicy):void 0,kr=typeof TrustedTypePolicy==\"function\"?p(TrustedTypePolicy.prototype.createHTML):void 0,st,Qt,Cr=t=>{if(st===void 0)try{st=xr(Nr,Qr,{__proto__:null,createHTML:e=>{if(e!==Qt)throw new TypeError(\"The exit interstitial policy makes only the markup that the guard opened.\");return e}})}catch{st=null}if(st){Qt=t;try{return kr(st,t)}catch{return}finally{Qt=void 0}}},un=(t,e)=>Jr[t]===!0||e&&t===\"noscript\",Mr=t=>{let e=\"\",n=0;Rt.lastIndex=0;for(let o=R(Rt,t);o;o=R(Rt,t)){let r=o[1]?Re(o[1],16):Re(o[2],10);e+=`${B(t,n,o.index)}${r<128?Ro(r):\"\\uFFFD\"}`,n=Rt.lastIndex}return A(e+B(t,n))===\"closed\"},Pr=(t,e,n)=>{if(n===\"script\"){let o=0;Tt.lastIndex=e;for(let r=R(Tt,t);r;r=R(Tt,t))if(r[1]===\"/\"){if(o<2)return r.index;o=1}else r[1]===\"\"?o=o===1?2:o:r[0]===\"-->\"?o=0:(o=o||1,Tt.lastIndex=r.index+2)}else if(n!==\"plaintext\"){se.lastIndex=e;for(let o=R(se,t);o;o=R(se,t))if(A(o[1])===n)return o.index}return-1},Ir=(t,e,n)=>{let o=!0,r;try{r=Or(t)}catch{o=!1,r=`${t}`}let c={__proto__:null},i=!1,d=(_,b)=>{let w=!b;$.lastIndex=_;for(let D=R($,r);D;D=R($,r)){if(D[2])return $.lastIndex;if(!w&&A(D[3])===\"shadowrootmode\"){w=!0;let te=D[4]??D[5]??D[6];if(te!==void 0&&Mr(te)){let mn=r[$.lastIndex-1],gn=D[6]===void 0&&(mn==='\"'||mn===\"'\")?$.lastIndex-1:$.lastIndex;c[gn-te.length]=gn,i=!0}}}return-1},y=un(e,n)?0:-1,s=y===0||kn[e]?-1:0,l;for(;s>=0;){l&&(s=Pr(r,s,l),l=void 0),ne.lastIndex=s;let _=s<0?null:R(ne,r);if(!_)break;if(s=ne.lastIndex,_[1])r[s]===\">\"?s+=1:r[s]===\"-\"&&r[s+1]===\">\"?s+=2:(oe.lastIndex=s,s=R(oe,r)?oe.lastIndex:-1);else if(_[2])re.lastIndex=s,s=R(re,r)?re.lastIndex:-1;else{let b=A(_[4]),w=_[3]===\"\";if(s=d(s,w&&b===\"template\"),w&&un(b,n)){y=s;break}l=w&&kn[b]?b:void 0}}if(y>=0){it.lastIndex=y;for(let _=R(it,r);_;_=R(it,r))d(it.lastIndex-1,!0),it.lastIndex=_.index+1}if(!i)return o?t:r;let f=\"\",a=0;for(St.lastIndex=0;R(St,r);){let _=c[St.lastIndex];_!==void 0&&(f+=`${B(r,a,St.lastIndex)}open`,a=_)}let E=f+B(r,a);return o?Cr(E)??t:E},Lr=t=>{try{return J(t)===xn?Nt(t):\"svg\"}catch{return}},Dr=[[Element.prototype,\"setHTMLUnsafe\",!0],[ShadowRoot.prototype,\"setHTMLUnsafe\",!0],[Document,\"parseHTMLUnsafe\",!1],[Element.prototype,\"setHTML\",!0],[ShadowRoot.prototype,\"setHTML\",!0],[Document,\"parseHTML\",!1]];for(let[t,e,n]of Dr){let o=t[e];typeof o==\"function\"&&(t[e]={[e](...r){return r.length>0&&(r[0]=Ir(r[0],Lr(this),n)),k(o,this,r)}}[e])}let _t=()=>{S&&x(S,\"navigate\",Po,!0),q(h,\"click\",Ft,!0),q(h,\"auxclick\",Ft,!0),q(h,\"submit\",jt,!0),q(h,\"formdata\",zo,!0),q(h,\"click\",mt,!0),q(h,\"focusin\",mt,!0)};_t();let N=Reflect.apply,vr=Document.prototype.open,Zt=Document.prototype.write,Ar=Document.prototype.writeln,V=h.trustedTypes,fn=V?.emptyHTML??\"\",dn=g.implementation.createDocument(null,null,null),Fr=u(DOMException.prototype,\"name\"),yn=t=>{try{return Fr(t)===\"InvalidStateError\"}catch{return!1}},Hr=(t,e,n)=>{try{N(e,dn,n)}catch(o){if(!yn(o))throw o}try{N(Zt,t,[fn])}finally{_t()}return N(e,t,n)},Ur=()=>{let t=Reflect.get,e=Proxy,n=typeof V?.isHTML==\"function\"?p(V.isHTML):void 0,o=s=>{let l=[];for(let f=0;f<s.length;f+=1){let a=s[f];tt(l,n&&n(V,a)?a:`${a}`)}return l},r,c=(s,l)=>{if(s.length!==l.length)return!1;for(let f=0;f<s.length;f+=1)if(s[f]!==l[f])return!1;return!0},i=s=>(...l)=>{let f=r;if(r=void 0,f?.replays)return c(f.args,l)?f.value:N(s,void 0,l);if(!f)return N(s,void 0,l);try{let a=N(s,void 0,l);f.value=a==null?a:`${a}`}catch(a){throw f.threw=!0,a}return f.args=l,f.value},d=s=>s===null||typeof s!=\"object\"&&typeof s!=\"function\"?s:new e({__proto__:null},{__proto__:null,get(l,f){let a=t(s,f);return f===\"createHTML\"&&typeof a==\"function\"?i(a):a}}),y=h.TrustedTypePolicyFactory;if(V&&typeof y==\"function\"){let s=y.prototype,l=s.createPolicy,f={createPolicy(...a){if(this!==V||a.length===0)return N(l,this,a);let E=`${a[0]}`,_=a.length>1?a[1]:void 0;return N(l,this,[E,E===\"default\"?d(_):_])}};Object.defineProperty(s,\"createPolicy\",{...Object.getOwnPropertyDescriptor(s,\"createPolicy\"),value:f.createPolicy})}return(s,l,f)=>{let a=o(f),E={__proto__:null,replays:!1,threw:!1,args:void 0,value:void 0};r=E;try{N(l,dn,a)}catch(_){if(E.threw||!yn(_))throw _}finally{r=void 0}try{N(Zt,s,[fn])}finally{_t()}E.args&&(E.replays=!0,r=E);try{return N(l,s,a)}finally{r=void 0}}},hn=m.writeOnce===!0?Ur():Hr,Wr={open(...t){try{return N(vr,this,t)}finally{_t()}},write(...t){return hn(this,Zt,t)},writeln(...t){return hn(this,Ar,t)}};for(let t of[\"open\",\"write\",\"writeln\"])Object.defineProperty(Document.prototype,t,{...Object.getOwnPropertyDescriptor(Document.prototype,t),value:Wr[t]})}Cn({\"site\":\"yogi-bare.co.uk\",\"exitPath\":\"\\/url\"});})();",
+          "//# sourceURL=exit-interstitial.js",
+          "</script>",
+          "<meta charset=\"UTF-8\">",
+          "<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">",
+          "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"theme-color\" content=\"#5b1d10\">",
+          "<link rel=\"canonical\" href=\"https://www.yogi-bare.co.uk/products/the-original-paws-sticky-grip-yoga-mat-wild-forest\">",
+          "<!-- ======================= Broadcast Theme V8.1.0 ========================= -->",
+          "<link rel=\"icon\" type=\"image/png\" href=\"//www.yogi-bare.co.uk/cdn/shop/files/yogibare_logos_star-01_-_Copy.png?crop=center&height=32&v=1691682626&width=32\">",
+          "<link rel=\"preconnect\" href=\"https://fonts.shopifycdn.com\" crossorigin><!-- Title and description ================================================ -->",
+          "<title>",
+          "Shop The Yogi Bare Wild Forest Ultra Grip Yoga Mat",
+          "</title>",
+          "<meta name=\"description\" content=\"Shop the Yogi Bare Wild Forest Yoga Mat pairs an ultra grip non slip surface with 4 mm of joint supportive cushioning and alignment markings to guide your practice.\">",
+          "<meta property=\"og:site_name\" content=\"Yogi Bare\">",
+          "<meta property=\"og:url\" content=\"https://www.yogi-bare.co.uk/products/the-original-paws-sticky-grip-yoga-mat-wild-forest\">",
+          "<meta property=\"og:title\" content=\"Shop The Yogi Bare Wild Forest Ultra Grip Yoga Mat\">",
+          "<meta property=\"og:type\" content=\"product\">",
+          "<meta property=\"og:description\" content=\"Shop the Yogi Bare Wild Forest Yoga Mat pairs an ultra grip non slip surface with 4 mm of joint supportive cushioning and alignment markings to guide your practice.\"><meta property=\"og:image\" content=\"http://www.yogi-bare.co.uk/cdn/shop/files/Wild_Forest_Ships_From_copy.webp?v=1796902045\">",
+          "<meta property=\"og:image:secure_url\" content=\"https://www.yogi-bare.co.uk/cdn/shop/files/Wild_Forest_Ships_From_copy.webp?v=1796902045\">",
+          "<meta property=\"og:image:width\" content=\"1920\">",
+          "<meta property=\"og:image:height\" content=\"1920\"><meta property=\"og:price:amount\" content=\"70.00\">",
+          "<meta property=\"og:price:currency\" content=\"USD\"><meta name=\"twitter:card\" content=\"summary_large_image\">",
+          "<meta name=\"twitter:title\" content=\"Shop The Yogi Bare Wild Forest Ultra Grip Yoga Mat\">",
+          "<meta name=\"twitter:description\" content=\"Shop the Yogi Bare Wild Forest Yoga Mat pairs an ultra grip non slip surface with 4 mm of joint supportive cushioning and alignment markings to guide your practice.\">",
+          "<!-- CSS ================================================================== -->",
+          "<link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/figtree/figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n5.ad5b4b72b59a00358afc706450c864c3c8323842.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/libre_caslon_text/librecaslontext_i4.6006c7d91a651dda74488d42fbeedf5e4d6b59ef.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2\" type=\"font/woff2\" crossorigin><link href=\"//www.yogi-bare.co.uk/cdn/shop/t/116/assets/theme.css?v=16727466340529793661794842448\" rel=\"stylesheet\" type=\"text/css\" media=\"all\" />",
+          "<!-- Theme Javascript ============================================================== -->",
+          "<!-- Shopify app scripts =========================================================== -->"
+        ],
+        "confidence": 0.8500000000000001
+      }
+    ],
+    "shopifyId": 7911520108682,
+    "shopifyHandle": "the-original-paws-sticky-grip-yoga-mat-wild-forest",
+    "shopifyVendor": "Yogi Bare",
+    "shopifyProductType": "Yoga Mat",
+    "shopifyTags": [
+      "_Bestseller",
+      "LIVE",
+      "Mat",
+      "review-the-original-paws",
+      "Ships From",
+      "wholesale"
+    ],
+    "shopifyCreatedAt": "2024-02-27T10:56:20+00:00",
+    "shopifyPublishedAt": "2025-08-14T19:07:34+01:00",
+    "shopifyUpdatedAt": "2026-12-30T23:53:07+00:00",
+    "variantsCount": 1,
+    "minPrice": 70,
+    "maxPrice": 70,
+    "variantPriceValues": [
+      70
+    ],
+    "priceCurrency": "USD",
+    "minGrams": 2300,
+    "maxGrams": 2300,
+    "variantGramsValues": [
+      2300
+    ],
+    "variantGramsZeroOrMissingCount": 0,
+    "variantGramsCoverage": 1,
+    "variantGramsAllZeroOrMissing": false,
+    "isAvailable": false,
+    "thicknessMmMin": 4,
+    "thicknessMmMax": 4,
+    "thicknessMmx10Values": [
+      40
+    ],
+    "shopifyOptions": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Wild_Forest_Ships_From_copy.webp?v=1796902045",
+        "width": 1920,
+        "height": 1920,
+        "position": 1
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Wild_Forest_Website_5.png?v=1771080702",
+        "width": 1920,
+        "height": 1920,
+        "position": 2
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/YB-WildForest_cef99fdc-1ec9-4c23-8aa6-b2bad20d9e39.jpg?v=1771080702",
+        "width": 2000,
+        "height": 2000,
+        "position": 3
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Wild_Forest_Website_7.png?v=1771080702",
+        "width": 1920,
+        "height": 1920,
+        "position": 4
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Wild_Forest_Website_3.png?v=1771080702",
+        "width": 1920,
+        "height": 1920,
+        "position": 5
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Wild_Forest_Website_6.png?v=1771080702",
+        "width": 1920,
+        "height": 1920,
+        "position": 6
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Wild_Forest_Website_4.png?v=1771080702",
+        "width": 1920,
+        "height": 1920,
+        "position": 7
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Green_Mat_on_Soft_Grey_Backdrop-2.png?v=1794564130",
+        "width": 1121,
+        "height": 1403,
+        "position": 8
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Wild_Forest_Website_2_5b1fae48-3ce7-406a-a313-455b8ffc0657.png?v=1771080702",
+        "width": 1920,
+        "height": 1920,
+        "position": 9
+      }
+    ]
+  },
+  {
+    "brandId": "",
+    "brandSlug": "yogibare",
+    "name": "The Minimalist Ultra Grip Yoga Mat",
+    "slug": "yogibare-evergrip-non-slip-matte-yoga-mat-the-minimalist",
+    "titleOriginal": "The Minimalist Ultra Grip Yoga Mat",
+    "seriesKey": "yogibare:evergrip",
+    "seriesName": "EverGrip",
+    "seriesConfidence": 0.95,
+    "seriesVersion": "series-manual-v1",
+    "thickness": {
+      "value": 4,
+      "unit": "mm",
+      "source": "description",
+      "originalText": "4 mm"
+    },
+    "texture": "Grippy",
+    "textures": [
+      "Grippy"
+    ],
+    "textureSource": "title",
+    "textureConfidence": 0.85,
+    "features": [
+      "Eco-Friendly",
+      "Non-Slip",
+      "Alignment Marks"
+    ],
+    "productPageSections": [
+      {
+        "heading": "Details",
+        "items": [
+          "details:e,plan:void 0,done:!1};n=r,et(At,t,r),Se(h,()=>{let{plan:c}=r;r.done=!0,r.plan=void 0,Oe(At,t),c?.()},0)}let o=K(t);for(let r=0;r<o.length;r+=1){let c=o[r],i=O(c);if(i===\"button\"||i===\"input\"){et(ve,c,n);return}}},Ft=(t,e)=>{if(e&&at(t))return;let n=pe(t),o=vt(t);if(!o||n===\"auxclick\"&&o.button!==1)return;n===\"click\"&&Ae(t,o);let r=Io(t);!r||!C(U(r.href,pt(g)))||De(t,n,Ho(r.node,n,o))},ot=(t,e,n,o)=>(e?T(e,n):null)??T(t,o),Ht=(t,e)=>A(ot(t,e,\"formmethod\",\"method\")??\"\"),Uo=(t,e,n)=>lt(ot(t,e,\"formtarget\",\"target\")??Ce(),n),Ut=(t,e)=>{let n=ot(t,e,\"formaction\",\"action\");return n?U(n,pt(g)):U(oo(g))},Fe=(t,e)=>{let n=Ht(t,e);if(n===\"post\"||n===\"dialog\")return;let o=Ut(t,e);return o&&(o.protocol===\"https:\"||o.protocol===\"http:\")?o:void 0},He=(t,e)=>{if(Ht(t,e)!==\"post\")return;let n=Ut(t,e);return n&&(n.protocol===\"https:\"||n.protocol===\"http:\")?n:void 0},Ue=(t,e)=>{let n=Fe(t,e);if(C(n))return n;let o=Pt?He(t,e):void 0;return C(o)?o:void 0},We=(t,e)=>{if((e&&(O(e)===\"button\"?de:ye)(e))===t)try{return new ce(t,e)}catch{}return new ce(t)},Wt=t=>{let e=\"\",n=0;for(let o=0;o<t.length;o+=1){let r=Te(t,o);(r===13||r===10)&&(e+=`${B(t,n,o)}\\r",
+          "`,r===13&&Te(t,o+1)===10&&(o+=1),n=o+1)}return n===0?t:e+B(t,n)},Wo=t=>{try{return Wt($n(t))}catch{return\"\"}},$o=(t,e,n)=>{let o;try{o=We(t,e)}catch{return}try{let r=new P(n.href),c=new Dn;return le(o,(i,d)=>{Wn(c,Wt(d),typeof i==\"string\"?Wt(i):Wo(i))}),Ln(r,`?${Un(c)}`),U(bt(r))??n}catch{return n}},jo=(t,e)=>{let n=[],o=!0;try{le(We(t,e),(r,c)=>{typeof r!=\"string\"&&!j&&(o=!1),tt(n,[c,r])})}catch{return}return o?n:void 0},Ko=(t,e)=>{let n;if(typeof e!=\"string\"){n=Z(g,\"input\");let o=new j;Fn(vn(o),e),I(n,\"type\",\"file\"),Hn(n,An(o))}else e!==\"UTF-8\"&&A(t)===\"_charset_\"?(n=Z(g,\"textarea\"),mo(n,e)):(n=Z(g,\"input\"),I(n,\"type\",\"hidden\"),I(n,\"value\",e));return I(n,\"name\",t),n},$t=null,Bo=(t,e)=>{let n=Z(g,\"form\");for(let o=0;o<t.length;o+=2)t[o+1]!==null&&I(n,t[o],t[o+1]);for(let o=0;o<e.length;o+=1)Ot(n,Ko(e[o][0],e[o][1]));$t=n;try{Ot(ro(g),n),_e(n)}finally{$t=null,Qn(n)}},qo=t=>{if(!(!t||O(t)===\"input\"&&A(T(t,\"type\")??\"\")===\"image\"))return T(t,\"value\")??void 0},zo=t=>{ue(t)===$t&&ae(t)},$e=(t,e,n)=>{if(!Q(t))return G;if(Ht(t,e)===\"dialog\"){let l=Ee&&go(t,\"dialog\"),f=qo(e);return{__proto__:null,go:()=>(l&&Ee(l,f),!1)}}let r=Fe(t,e),c=Uo(t,e,n);if(C(r)){let l={target:yt?\"\":c,noReferrer:Et(T(t,\"rel\"),null,nt()),replaces:!1},f=$o(t,e,r);return f&&Q(t)?{__proto__:null,here:l.target===\"\",go:()=>(z(f,\"submit\",l),l.target===\"\")}:G}let i=Pt?He(t,e):void 0;if(C(i)){let l={target:yt?\"\":c,noReferrer:Et(T(t,\"rel\"),null,nt()),replaces:!1};return Q(t)?{__proto__:null,here:l.target===\"\",go:()=>(z(i,\"submit\",l),l.target===\"\")}:G}let d=Ut(t,e);if(!d)return G;let y=[\"action\",d.href,\"method\",ot(t,e,\"formmethod\",\"method\"),\"enctype\",ot(t,e,\"formenctype\",\"enctype\"),\"target\",c||\"_self\",\"accept-charset\",T(t,\"accept-charset\"),\"rel\",T(t,\"rel\")],s=jo(t,e);return s&&Q(t)?{__proto__:null,go:()=>(Bo(y,s),c===\"\")}:G},Go=(t,e,n)=>({__proto__:null,plan:()=>$e(t,e,n)}),je=new F,jt=t=>{if(!t.isTrusted)return;let e=H(je,t);if(e){e();return}let n=ue(t);if(O(n)!==\"form\"||ut(n)!==g)return;let o=fe?fe(t):null;if(!Ue(n,o))return;let r=o?H(ve,o):void 0,c=r&&!r.done?r:void 0;De(t,\"submit\",Go(n,o,c?.details??wt),c,je)},Y=t=>{try{return so(t)}catch{return null}},Yo=t=>{try{return co(t)}catch{try{return lo(t)}catch{return null}}},Xo=(t,e,n)=>{let o=Yo(t);if(o)return o;let r=L(t);return r===null&&(n||t!==e)?Y(t):r},Kt=t=>{try{return O(t)!==\"fieldset\"&&uo(t,\":disabled\")}catch{return!1}},Vo=t=>{try{let e=O(t);if(e===\"summary\"){let o=L(t);return O(o)===\"details\"&&po(o,\":scope > summary\")===t}if(e===\"button\"){let o=ao(t);return(o===\"submit\"||o===\"reset\")&&de(t)!==null&&!Kt(t)}let n=e===\"input\"?io(t):\"\";return n===\"submit\"||n===\"image\"||n===\"reset\"?ye(t)!==null&&!Kt(t):n===\"checkbox\"||n===\"radio\"||n===\"file\"||n===\"color\"}catch{return!1}},Jo=(t,e,n)=>{let o,r;try{o=ut(t),r=ft(t)}catch{return}if(!(o!==g||(n?ft(t,Yr):r)===g))for(let c=t;c!==null;){let i=O(c);if(i===\"a\"||i===\"area\")return i===\"a\"||Q(c)?c:void 0;if(!e||Vo(c))return;c=Xo(c,r,n)}},Ke=t=>{t.here?Dt(t.go):t.go()},Be=(t,e,n,o)=>{let r=Jo(t,e,n);return!r||!C(Ie(r))?!1:(Ke(Le(r,\"click\",o)),!0)},Qo=t=>{if(at(t))return;let e=vt(t);e&&Ae(t,e)},qe=t=>{Y(t)!==null&&(x(t,\"submit\",jt,!0),x(t,\"click\",Qo,!0))},Bt=t=>{try{for(let e=ft(t);Y(e)!==null;e=ft(Y(e)))qe(e)}catch{}},Zo=t=>{try{return L(t)===null}catch{return!1}},mt=t=>{let e=K(t);for(let n=0;n<e.length;n+=1)Zo(e[n])&&qe(e[n])},tr=t=>{try{return ut(K(t)[0])===g}catch{return!1}},ze=t=>{tr(t)&&(mt(t),Ft(t,!0))},Ge=HTMLFormElement.prototype.requestSubmit;typeof Ge==\"function\"&&(HTMLFormElement.prototype.requestSubmit={requestSubmit(...t){return Bt(this),k(Ge,this,t)}}.requestSubmit);let er=t=>{try{return pe(t)}catch{return}};HTMLElement.prototype.click={click(){Bt(this),(Kt(this)||!Be(this,!0,!0,wt))&&ge(this)}}.click,EventTarget.prototype.dispatchEvent={dispatchEvent(t){if(er(t)===\"click\"&&(Bt(this),!at(t))){let e=vt(t);if(e&&Be(this,fo(t),yo(t),e))return!0}return ho(this,t)}}.dispatchEvent,HTMLFormElement.prototype.submit={submit(){let t=O(this)===\"form\"&&ut(this)===g&&Ue(this,null)?$e(this,null,wt):void 0;if(t){Ke(t);return}_e(this)}}.submit;let nr=t=>{let e=R(Xr,t);return e!==null&&R(Vr,e[1]??\"\")!==null};m.windowOpen===\"enforce\"&&(h.open={open(t,e,n){let o=t===void 0?\"\":`${t}`,r=e===void 0?\"_blank\":`${e}`,c=n===void 0?\"\":`${n}`,i=U(o,pt(g));if(!C(i))return we(h,o,r,c);let d={target:yt?\"\":lt(r||\"_blank\",wt),noReferrer:nr(c)||nt(),replaces:!1};return d.target===\"\"?Dt(()=>z(i,\"navigate\",d)):z(i,\"navigate\",d),null}}.open);let or=p(Element.prototype.attachShadow),rr=u(ShadowRoot.prototype,\"mode\"),rt=(t,e)=>{let n=Object.getOwnPropertyDescriptor(t,e);return n?.get?p(n.get):void 0},qt=rt(ShadowRoot.prototype,\"clonable\"),Ye=rt(ShadowRoot.prototype,\"delegatesFocus\"),Xe=rt(ShadowRoot.prototype,\"serializable\"),Ve=rt(ShadowRoot.prototype,\"slotAssignment\"),Je=rt(ShadowRoot.prototype,\"customElementRegistry\"),sr=h.customElements,cr=Boolean,lr=Node.prototype.cloneNode,ir=Document.prototype.importNode,Qe=HTMLElement.prototype.attachInternals,X=u(Node.prototype,\"firstChild\"),ar=u(Node.prototype,\"lastChild\"),gt=u(Node.prototype,\"nextSibling\"),pr=p(Node.prototype.contains),Ze=u(Node.prototype,\"nodeName\"),ur=u(Element.prototype,\"shadowRoot\"),tn=u(HTMLTemplateElement.prototype,\"content\"),fr=p(Element.prototype.matches),zt=t=>{try{return ur(t)}catch{return null}},en=t=>O(t)===\"template\"&&J(t)===xn,dr=t=>{try{return!fr(t,\":defined\")}catch{return!1}},yr=t=>{let e={__proto__:null,mode:\"closed\",clonable:!0};if(Ye&&(e.delegatesFocus=Ye(t)),Xe&&(e.serializable=Xe(t)),Ve&&(e.slotAssignment=Ve(t)),Je){let n=Je(t);n!==sr&&(e.customElementRegistry=n)}return e},Gt=new F,nn=new Ct,Yt=!1,W,Xt=new Ct,on=(t,e)=>{let n=e,o=!1;if(qt&&e!==null&&(typeof e==\"object\"||typeof e==\"function\")){let c=`${e.mode}`,i=cr(e.clonable);o=i&&c===\"closed\",n={__proto__:e,mode:c,clonable:i&&!o}}let r=or(t,n);return x(r,\"submit\",jt,!0),rr(r)===\"closed\"&&(x(r,\"click\",ze,!0),x(r,\"auxclick\",ze,!0),x(r,\"focusin\",mt,!0)),o&&(et(Gt,t,r),Mt(nn,r),Yt=!0),r},rn=(t,e,n)=>{let o;try{o=on(e,yr(t))}catch{return}for(let r=X(t);r;r=gt(r))Ot(o,n(r))},sn=(t,e,n,o=X(t))=>{for(let r=o,c=X(e);r&&c;)n(r,c),r=gt(r),c=gt(c)},hr=(t,e,n)=>{let o={__proto__:null},r=0;for(let i=t,d=L(i)||Y(i);d;i=d,d=L(i)||Y(i))o[r]=i,r+=1;let c=e;for(;c&&r>0;){r-=1;let i=o[r],d=L(i),y=null;d?n(c,d,(s,l)=>{l===i&&(y=s)}):y=zt(c),c=y}return c},cn=t=>{if(!W||!dr(t)||dt(Xt,t))return;let e=hr(t,W.source,W.pairs),n=e&&H(Gt,e);n&&O(t)===Nt(e)&&J(t)===J(e)&&(Mt(Xt,t),rn(n,t,W.cloneChild))},mr={attachShadow(t){return cn(this),on(this,t)}}.attachShadow;if(Element.prototype.attachShadow=mr,Qe&&(HTMLElement.prototype.attachInternals={attachInternals(...t){return cn(this),k(Qe,this,t)}}.attachInternals),qt){let{configurable:t,enumerable:e}=Object.getOwnPropertyDescriptor(ShadowRoot.prototype,\"clonable\");be(ShadowRoot.prototype,\"clonable\",{__proto__:null,configurable:t,enumerable:e,get:Object.getOwnPropertyDescriptor({get clonable(){return dt(nn,this)||qt(this)}},\"clonable\").get})}let gr=(t,e,n,o,r)=>{let c={__proto__:null},i=0,d=(y,s)=>{c[i]=y,c[i+1]=s,i+=2};for(r?d(t,e):o(t,e,d);i>0;){i-=2;let y=c[i],s=c[i+1];if(Ze(y)===Ze(s)){let l=H(Gt,y);l&&!dt(Xt,s)&&rn(l,s,n),o(y,s,d),en(y)&&en(s)&&d(tn(y),tn(s));let f=zt(y),a=zt(s);f&&a&&d(f,a)}}},Vt=(t,e,n,o,r,c=sn,i=!0)=>{if(!Yt)return k(t,e,n);let d=W;W={__proto__:null,source:o,cloneChild:r,pairs:c};let y;try{y=k(t,e,n)}finally{W=d}return gr(o,y,r,c,i),y},Jt={cloneNode(...t){return Vt(lr,this,t,this,e=>k(Jt,e,[!0]))}}.cloneNode;Node.prototype.cloneNode=Jt;let ln={importNode(...t){return Vt(ir,this,t,t[0],e=>k(ln,this,[e,!0]))}}.importNode;Document.prototype.importNode=ln;let _r=u(Range.prototype,\"startContainer\"),Er=u(Range.prototype,\"startOffset\"),wr=u(Range.prototype,\"endContainer\"),Tr=u(Range.prototype,\"commonAncestorContainer\"),Rr=Range.prototype.cloneContents,Sr=Range.prototype.extractContents,an=(t,e)=>{if(t===e||!pr(t,e))return null;let n=e;for(;L(n)!==t;)n=L(n);return n},br=(t,e)=>{let n=X(t);for(let o=e;n&&o>0;o-=1)n=gt(n);return n},pn=(t,e,n,o)=>{if(!Yt)return k(t,e,n);let r=_r(e),c=Er(e),i=wr(e),d=(y,s,l)=>{let f=an(y,r),a=an(y,i);if(o&&(f||a||y===r||y===i)){let E=X(s),_=ar(s);f&&E&&l(f,E),a&&_&&l(a,_);return}sn(y,s,l,y===r?br(y,c):f??X(y))};return Vt(t,e,n,Tr(e),y=>k(Jt,y,[!0]),d,!1)};Range.prototype.cloneContents={cloneContents(...t){return pn(Rr,this,t,!1)}}.cloneContents,Range.prototype.extractContents={extractContents(...t){return pn(Sr,this,t,!0)}}.extractContents;let Or=typeof TrustedHTML==\"function\"?p(TrustedHTML.prototype.toString):void 0,Nr=h.trustedTypes,xr=typeof TrustedTypePolicyFactory==\"function\"?p(TrustedTypePolicyFactory.prototype.createPolicy):void 0,kr=typeof TrustedTypePolicy==\"function\"?p(TrustedTypePolicy.prototype.createHTML):void 0,st,Qt,Cr=t=>{if(st===void 0)try{st=xr(Nr,Qr,{__proto__:null,createHTML:e=>{if(e!==Qt)throw new TypeError(\"The exit interstitial policy makes only the markup that the guard opened.\");return e}})}catch{st=null}if(st){Qt=t;try{return kr(st,t)}catch{return}finally{Qt=void 0}}},un=(t,e)=>Jr[t]===!0||e&&t===\"noscript\",Mr=t=>{let e=\"\",n=0;Rt.lastIndex=0;for(let o=R(Rt,t);o;o=R(Rt,t)){let r=o[1]?Re(o[1],16):Re(o[2],10);e+=`${B(t,n,o.index)}${r<128?Ro(r):\"\\uFFFD\"}`,n=Rt.lastIndex}return A(e+B(t,n))===\"closed\"},Pr=(t,e,n)=>{if(n===\"script\"){let o=0;Tt.lastIndex=e;for(let r=R(Tt,t);r;r=R(Tt,t))if(r[1]===\"/\"){if(o<2)return r.index;o=1}else r[1]===\"\"?o=o===1?2:o:r[0]===\"-->\"?o=0:(o=o||1,Tt.lastIndex=r.index+2)}else if(n!==\"plaintext\"){se.lastIndex=e;for(let o=R(se,t);o;o=R(se,t))if(A(o[1])===n)return o.index}return-1},Ir=(t,e,n)=>{let o=!0,r;try{r=Or(t)}catch{o=!1,r=`${t}`}let c={__proto__:null},i=!1,d=(_,b)=>{let w=!b;$.lastIndex=_;for(let D=R($,r);D;D=R($,r)){if(D[2])return $.lastIndex;if(!w&&A(D[3])===\"shadowrootmode\"){w=!0;let te=D[4]??D[5]??D[6];if(te!==void 0&&Mr(te)){let mn=r[$.lastIndex-1],gn=D[6]===void 0&&(mn==='\"'||mn===\"'\")?$.lastIndex-1:$.lastIndex;c[gn-te.length]=gn,i=!0}}}return-1},y=un(e,n)?0:-1,s=y===0||kn[e]?-1:0,l;for(;s>=0;){l&&(s=Pr(r,s,l),l=void 0),ne.lastIndex=s;let _=s<0?null:R(ne,r);if(!_)break;if(s=ne.lastIndex,_[1])r[s]===\">\"?s+=1:r[s]===\"-\"&&r[s+1]===\">\"?s+=2:(oe.lastIndex=s,s=R(oe,r)?oe.lastIndex:-1);else if(_[2])re.lastIndex=s,s=R(re,r)?re.lastIndex:-1;else{let b=A(_[4]),w=_[3]===\"\";if(s=d(s,w&&b===\"template\"),w&&un(b,n)){y=s;break}l=w&&kn[b]?b:void 0}}if(y>=0){it.lastIndex=y;for(let _=R(it,r);_;_=R(it,r))d(it.lastIndex-1,!0),it.lastIndex=_.index+1}if(!i)return o?t:r;let f=\"\",a=0;for(St.lastIndex=0;R(St,r);){let _=c[St.lastIndex];_!==void 0&&(f+=`${B(r,a,St.lastIndex)}open`,a=_)}let E=f+B(r,a);return o?Cr(E)??t:E},Lr=t=>{try{return J(t)===xn?Nt(t):\"svg\"}catch{return}},Dr=[[Element.prototype,\"setHTMLUnsafe\",!0],[ShadowRoot.prototype,\"setHTMLUnsafe\",!0],[Document,\"parseHTMLUnsafe\",!1],[Element.prototype,\"setHTML\",!0],[ShadowRoot.prototype,\"setHTML\",!0],[Document,\"parseHTML\",!1]];for(let[t,e,n]of Dr){let o=t[e];typeof o==\"function\"&&(t[e]={[e](...r){return r.length>0&&(r[0]=Ir(r[0],Lr(this),n)),k(o,this,r)}}[e])}let _t=()=>{S&&x(S,\"navigate\",Po,!0),q(h,\"click\",Ft,!0),q(h,\"auxclick\",Ft,!0),q(h,\"submit\",jt,!0),q(h,\"formdata\",zo,!0),q(h,\"click\",mt,!0),q(h,\"focusin\",mt,!0)};_t();let N=Reflect.apply,vr=Document.prototype.open,Zt=Document.prototype.write,Ar=Document.prototype.writeln,V=h.trustedTypes,fn=V?.emptyHTML??\"\",dn=g.implementation.createDocument(null,null,null),Fr=u(DOMException.prototype,\"name\"),yn=t=>{try{return Fr(t)===\"InvalidStateError\"}catch{return!1}},Hr=(t,e,n)=>{try{N(e,dn,n)}catch(o){if(!yn(o))throw o}try{N(Zt,t,[fn])}finally{_t()}return N(e,t,n)},Ur=()=>{let t=Reflect.get,e=Proxy,n=typeof V?.isHTML==\"function\"?p(V.isHTML):void 0,o=s=>{let l=[];for(let f=0;f<s.length;f+=1){let a=s[f];tt(l,n&&n(V,a)?a:`${a}`)}return l},r,c=(s,l)=>{if(s.length!==l.length)return!1;for(let f=0;f<s.length;f+=1)if(s[f]!==l[f])return!1;return!0},i=s=>(...l)=>{let f=r;if(r=void 0,f?.replays)return c(f.args,l)?f.value:N(s,void 0,l);if(!f)return N(s,void 0,l);try{let a=N(s,void 0,l);f.value=a==null?a:`${a}`}catch(a){throw f.threw=!0,a}return f.args=l,f.value},d=s=>s===null||typeof s!=\"object\"&&typeof s!=\"function\"?s:new e({__proto__:null},{__proto__:null,get(l,f){let a=t(s,f);return f===\"createHTML\"&&typeof a==\"function\"?i(a):a}}),y=h.TrustedTypePolicyFactory;if(V&&typeof y==\"function\"){let s=y.prototype,l=s.createPolicy,f={createPolicy(...a){if(this!==V||a.length===0)return N(l,this,a);let E=`${a[0]}`,_=a.length>1?a[1]:void 0;return N(l,this,[E,E===\"default\"?d(_):_])}};Object.defineProperty(s,\"createPolicy\",{...Object.getOwnPropertyDescriptor(s,\"createPolicy\"),value:f.createPolicy})}return(s,l,f)=>{let a=o(f),E={__proto__:null,replays:!1,threw:!1,args:void 0,value:void 0};r=E;try{N(l,dn,a)}catch(_){if(E.threw||!yn(_))throw _}finally{r=void 0}try{N(Zt,s,[fn])}finally{_t()}E.args&&(E.replays=!0,r=E);try{return N(l,s,a)}finally{r=void 0}}},hn=m.writeOnce===!0?Ur():Hr,Wr={open(...t){try{return N(vr,this,t)}finally{_t()}},write(...t){return hn(this,Zt,t)},writeln(...t){return hn(this,Ar,t)}};for(let t of[\"open\",\"write\",\"writeln\"])Object.defineProperty(Document.prototype,t,{...Object.getOwnPropertyDescriptor(Document.prototype,t),value:Wr[t]})}Cn({\"site\":\"yogi-bare.co.uk\",\"exitPath\":\"\\/url\"});})();",
+          "//# sourceURL=exit-interstitial.js",
+          "</script>",
+          "<meta charset=\"UTF-8\">",
+          "<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">",
+          "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"theme-color\" content=\"#5b1d10\">",
+          "<link rel=\"canonical\" href=\"https://www.yogi-bare.co.uk/products/evergrip-non-slip-matte-yoga-mat-the-minimalist\">",
+          "<!-- ======================= Broadcast Theme V8.1.0 ========================= -->",
+          "<link rel=\"icon\" type=\"image/png\" href=\"//www.yogi-bare.co.uk/cdn/shop/files/yogibare_logos_star-01_-_Copy.png?crop=center&height=32&v=1691682626&width=32\">",
+          "<link rel=\"preconnect\" href=\"https://fonts.shopifycdn.com\" crossorigin><!-- Title and description ================================================ -->",
+          "<title>",
+          "Shop The Minimalist Ultra Grip Yoga Mat",
+          "&ndash; Yogi Bare",
+          "</title>",
+          "<meta name=\"description\" content=\"The Yogi Bare Minimalist Yoga Mat pairs ultra grip and 4 mm of firm cushioning with a hard-wearing matte black finish that wipes clean. Minimal design but still features alignment markers.\">",
+          "<meta property=\"og:site_name\" content=\"Yogi Bare\">",
+          "<meta property=\"og:url\" content=\"https://www.yogi-bare.co.uk/products/evergrip-non-slip-matte-yoga-mat-the-minimalist\">",
+          "<meta property=\"og:title\" content=\"Shop The Minimalist Ultra Grip Yoga Mat\">",
+          "<meta property=\"og:type\" content=\"product\">",
+          "<meta property=\"og:description\" content=\"The Yogi Bare Minimalist Yoga Mat pairs ultra grip and 4 mm of firm cushioning with a hard-wearing matte black finish that wipes clean. Minimal design but still features alignment markers.\"><meta property=\"og:image\" content=\"http://www.yogi-bare.co.uk/cdn/shop/files/EverGrip_Minimal_Ships_From.webp?v=1796172759\">",
+          "<meta property=\"og:image:secure_url\" content=\"https://www.yogi-bare.co.uk/cdn/shop/files/EverGrip_Minimal_Ships_From.webp?v=1796172759\">",
+          "<meta property=\"og:image:width\" content=\"3334\">",
+          "<meta property=\"og:image:height\" content=\"3334\"><meta property=\"og:price:amount\" content=\"70.00\">",
+          "<meta property=\"og:price:currency\" content=\"USD\"><meta name=\"twitter:card\" content=\"summary_large_image\">",
+          "<meta name=\"twitter:title\" content=\"Shop The Minimalist Ultra Grip Yoga Mat\">",
+          "<meta name=\"twitter:description\" content=\"The Yogi Bare Minimalist Yoga Mat pairs ultra grip and 4 mm of firm cushioning with a hard-wearing matte black finish that wipes clean. Minimal design but still features alignment markers.\">",
+          "<!-- CSS ================================================================== -->",
+          "<link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/figtree/figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n5.ad5b4b72b59a00358afc706450c864c3c8323842.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/libre_caslon_text/librecaslontext_i4.6006c7d91a651dda74488d42fbeedf5e4d6b59ef.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2\" type=\"font/woff2\" crossorigin><link href=\"//www.yogi-bare.co.uk/cdn/shop/t/116/assets/theme.css?v=16727466340529793661794842448\" rel=\"stylesheet\" type=\"text/css\" media=\"all\" />",
+          "<!-- Theme Javascript ============================================================== -->"
+        ],
+        "confidence": 0.8500000000000001
+      }
+    ],
+    "shopifyId": 8288671498378,
+    "shopifyHandle": "evergrip-non-slip-matte-yoga-mat-the-minimalist",
+    "shopifyVendor": "Yogi Bare",
+    "shopifyProductType": "Yoga Mat",
+    "shopifyTags": [
+      "LIVE",
+      "Mat",
+      "review-non-slip-mat",
+      "wholesale"
+    ],
+    "shopifyCreatedAt": "2024-09-10T11:29:38+01:00",
+    "shopifyPublishedAt": "2026-03-23T14:52:31+00:00",
+    "shopifyUpdatedAt": "2026-12-30T23:53:07+00:00",
+    "variantsCount": 1,
+    "minPrice": 70,
+    "maxPrice": 70,
+    "variantPriceValues": [
+      70
+    ],
+    "priceCurrency": "USD",
+    "minGrams": 2300,
+    "maxGrams": 2300,
+    "variantGramsValues": [
+      2300
+    ],
+    "variantGramsZeroOrMissingCount": 0,
+    "variantGramsCoverage": 1,
+    "variantGramsAllZeroOrMissing": false,
+    "isAvailable": false,
+    "thicknessMmMin": 4,
+    "thicknessMmMax": 4,
+    "thicknessMmx10Values": [
+      40
+    ],
+    "shopifyOptions": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/EverGrip_Minimal_Ships_From.webp?v=1796172759",
+        "width": 3334,
+        "height": 3334,
+        "position": 1
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Capture_YogiBare_LoganHouse_Campaign1405copy.jpg?v=1776511242",
+        "width": 960,
+        "height": 1280,
+        "position": 2
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/websitebackground-02_copy.png?v=1776511242",
+        "width": 3334,
+        "height": 3334,
+        "position": 3
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Selects_YogiBare_LoganHouse_Campaign1389_87595ee3-3cd2-49cb-9140-5e12e5664bcb.jpg?v=1776511242",
+        "width": 2000,
+        "height": 1500,
+        "position": 4
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/websitebackground-04_copy.png?v=1776511242",
+        "width": 3334,
+        "height": 3334,
+        "position": 5
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Midnight_Black_Web_11_73c80a59-b273-4ac4-8963-13ef0d89a1d7.jpg?v=1776511242",
+        "width": 1920,
+        "height": 1920,
+        "position": 6
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Minimal_Website_3_copy_copy.png?v=1776511242",
+        "width": 1920,
+        "height": 1920,
+        "position": 7
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/EverGrip_Minimal.jpg?v=1776511242",
+        "width": 3334,
+        "height": 3334,
+        "position": 8
+      }
+    ]
+  },
+  {
+    "brandId": "",
+    "brandSlug": "yogibare",
+    "name": "Midnight Black Paws Yoga Mat",
+    "slug": "yogibare-the-original-paws-sticky-grip-yoga-mat-midnight-black",
+    "titleOriginal": "Midnight Black Paws Yoga Mat",
+    "seriesKey": "yogibare:bare-paws-original",
+    "seriesName": "Bare Paws (The Original)",
+    "seriesConfidence": 0.95,
+    "seriesVersion": "series-manual-v1",
+    "description": "Our original yoga mat, with a sticky surface that helps keep hands and feet in place. For the flows you know by heart and the poses you’re still figuring out.",
+    "thickness": {
+      "value": 4,
+      "unit": "mm",
+      "source": "description",
+      "originalText": "4 mm"
+    },
+    "texture": "Grippy",
+    "textures": [
+      "Grippy"
+    ],
+    "textureSource": "description",
+    "textureConfidence": 0.65,
+    "features": [
+      "Eco-Friendly",
+      "Non-Slip",
+      "Alignment Marks"
+    ],
+    "productPageSections": [
+      {
+        "heading": "Details",
+        "items": [
+          "details:e,plan:void 0,done:!1};n=r,et(At,t,r),Se(h,()=>{let{plan:c}=r;r.done=!0,r.plan=void 0,Oe(At,t),c?.()},0)}let o=K(t);for(let r=0;r<o.length;r+=1){let c=o[r],i=O(c);if(i===\"button\"||i===\"input\"){et(ve,c,n);return}}},Ft=(t,e)=>{if(e&&at(t))return;let n=pe(t),o=vt(t);if(!o||n===\"auxclick\"&&o.button!==1)return;n===\"click\"&&Ae(t,o);let r=Io(t);!r||!C(U(r.href,pt(g)))||De(t,n,Ho(r.node,n,o))},ot=(t,e,n,o)=>(e?T(e,n):null)??T(t,o),Ht=(t,e)=>A(ot(t,e,\"formmethod\",\"method\")??\"\"),Uo=(t,e,n)=>lt(ot(t,e,\"formtarget\",\"target\")??Ce(),n),Ut=(t,e)=>{let n=ot(t,e,\"formaction\",\"action\");return n?U(n,pt(g)):U(oo(g))},Fe=(t,e)=>{let n=Ht(t,e);if(n===\"post\"||n===\"dialog\")return;let o=Ut(t,e);return o&&(o.protocol===\"https:\"||o.protocol===\"http:\")?o:void 0},He=(t,e)=>{if(Ht(t,e)!==\"post\")return;let n=Ut(t,e);return n&&(n.protocol===\"https:\"||n.protocol===\"http:\")?n:void 0},Ue=(t,e)=>{let n=Fe(t,e);if(C(n))return n;let o=Pt?He(t,e):void 0;return C(o)?o:void 0},We=(t,e)=>{if((e&&(O(e)===\"button\"?de:ye)(e))===t)try{return new ce(t,e)}catch{}return new ce(t)},Wt=t=>{let e=\"\",n=0;for(let o=0;o<t.length;o+=1){let r=Te(t,o);(r===13||r===10)&&(e+=`${B(t,n,o)}\\r",
+          "`,r===13&&Te(t,o+1)===10&&(o+=1),n=o+1)}return n===0?t:e+B(t,n)},Wo=t=>{try{return Wt($n(t))}catch{return\"\"}},$o=(t,e,n)=>{let o;try{o=We(t,e)}catch{return}try{let r=new P(n.href),c=new Dn;return le(o,(i,d)=>{Wn(c,Wt(d),typeof i==\"string\"?Wt(i):Wo(i))}),Ln(r,`?${Un(c)}`),U(bt(r))??n}catch{return n}},jo=(t,e)=>{let n=[],o=!0;try{le(We(t,e),(r,c)=>{typeof r!=\"string\"&&!j&&(o=!1),tt(n,[c,r])})}catch{return}return o?n:void 0},Ko=(t,e)=>{let n;if(typeof e!=\"string\"){n=Z(g,\"input\");let o=new j;Fn(vn(o),e),I(n,\"type\",\"file\"),Hn(n,An(o))}else e!==\"UTF-8\"&&A(t)===\"_charset_\"?(n=Z(g,\"textarea\"),mo(n,e)):(n=Z(g,\"input\"),I(n,\"type\",\"hidden\"),I(n,\"value\",e));return I(n,\"name\",t),n},$t=null,Bo=(t,e)=>{let n=Z(g,\"form\");for(let o=0;o<t.length;o+=2)t[o+1]!==null&&I(n,t[o],t[o+1]);for(let o=0;o<e.length;o+=1)Ot(n,Ko(e[o][0],e[o][1]));$t=n;try{Ot(ro(g),n),_e(n)}finally{$t=null,Qn(n)}},qo=t=>{if(!(!t||O(t)===\"input\"&&A(T(t,\"type\")??\"\")===\"image\"))return T(t,\"value\")??void 0},zo=t=>{ue(t)===$t&&ae(t)},$e=(t,e,n)=>{if(!Q(t))return G;if(Ht(t,e)===\"dialog\"){let l=Ee&&go(t,\"dialog\"),f=qo(e);return{__proto__:null,go:()=>(l&&Ee(l,f),!1)}}let r=Fe(t,e),c=Uo(t,e,n);if(C(r)){let l={target:yt?\"\":c,noReferrer:Et(T(t,\"rel\"),null,nt()),replaces:!1},f=$o(t,e,r);return f&&Q(t)?{__proto__:null,here:l.target===\"\",go:()=>(z(f,\"submit\",l),l.target===\"\")}:G}let i=Pt?He(t,e):void 0;if(C(i)){let l={target:yt?\"\":c,noReferrer:Et(T(t,\"rel\"),null,nt()),replaces:!1};return Q(t)?{__proto__:null,here:l.target===\"\",go:()=>(z(i,\"submit\",l),l.target===\"\")}:G}let d=Ut(t,e);if(!d)return G;let y=[\"action\",d.href,\"method\",ot(t,e,\"formmethod\",\"method\"),\"enctype\",ot(t,e,\"formenctype\",\"enctype\"),\"target\",c||\"_self\",\"accept-charset\",T(t,\"accept-charset\"),\"rel\",T(t,\"rel\")],s=jo(t,e);return s&&Q(t)?{__proto__:null,go:()=>(Bo(y,s),c===\"\")}:G},Go=(t,e,n)=>({__proto__:null,plan:()=>$e(t,e,n)}),je=new F,jt=t=>{if(!t.isTrusted)return;let e=H(je,t);if(e){e();return}let n=ue(t);if(O(n)!==\"form\"||ut(n)!==g)return;let o=fe?fe(t):null;if(!Ue(n,o))return;let r=o?H(ve,o):void 0,c=r&&!r.done?r:void 0;De(t,\"submit\",Go(n,o,c?.details??wt),c,je)},Y=t=>{try{return so(t)}catch{return null}},Yo=t=>{try{return co(t)}catch{try{return lo(t)}catch{return null}}},Xo=(t,e,n)=>{let o=Yo(t);if(o)return o;let r=L(t);return r===null&&(n||t!==e)?Y(t):r},Kt=t=>{try{return O(t)!==\"fieldset\"&&uo(t,\":disabled\")}catch{return!1}},Vo=t=>{try{let e=O(t);if(e===\"summary\"){let o=L(t);return O(o)===\"details\"&&po(o,\":scope > summary\")===t}if(e===\"button\"){let o=ao(t);return(o===\"submit\"||o===\"reset\")&&de(t)!==null&&!Kt(t)}let n=e===\"input\"?io(t):\"\";return n===\"submit\"||n===\"image\"||n===\"reset\"?ye(t)!==null&&!Kt(t):n===\"checkbox\"||n===\"radio\"||n===\"file\"||n===\"color\"}catch{return!1}},Jo=(t,e,n)=>{let o,r;try{o=ut(t),r=ft(t)}catch{return}if(!(o!==g||(n?ft(t,Yr):r)===g))for(let c=t;c!==null;){let i=O(c);if(i===\"a\"||i===\"area\")return i===\"a\"||Q(c)?c:void 0;if(!e||Vo(c))return;c=Xo(c,r,n)}},Ke=t=>{t.here?Dt(t.go):t.go()},Be=(t,e,n,o)=>{let r=Jo(t,e,n);return!r||!C(Ie(r))?!1:(Ke(Le(r,\"click\",o)),!0)},Qo=t=>{if(at(t))return;let e=vt(t);e&&Ae(t,e)},qe=t=>{Y(t)!==null&&(x(t,\"submit\",jt,!0),x(t,\"click\",Qo,!0))},Bt=t=>{try{for(let e=ft(t);Y(e)!==null;e=ft(Y(e)))qe(e)}catch{}},Zo=t=>{try{return L(t)===null}catch{return!1}},mt=t=>{let e=K(t);for(let n=0;n<e.length;n+=1)Zo(e[n])&&qe(e[n])},tr=t=>{try{return ut(K(t)[0])===g}catch{return!1}},ze=t=>{tr(t)&&(mt(t),Ft(t,!0))},Ge=HTMLFormElement.prototype.requestSubmit;typeof Ge==\"function\"&&(HTMLFormElement.prototype.requestSubmit={requestSubmit(...t){return Bt(this),k(Ge,this,t)}}.requestSubmit);let er=t=>{try{return pe(t)}catch{return}};HTMLElement.prototype.click={click(){Bt(this),(Kt(this)||!Be(this,!0,!0,wt))&&ge(this)}}.click,EventTarget.prototype.dispatchEvent={dispatchEvent(t){if(er(t)===\"click\"&&(Bt(this),!at(t))){let e=vt(t);if(e&&Be(this,fo(t),yo(t),e))return!0}return ho(this,t)}}.dispatchEvent,HTMLFormElement.prototype.submit={submit(){let t=O(this)===\"form\"&&ut(this)===g&&Ue(this,null)?$e(this,null,wt):void 0;if(t){Ke(t);return}_e(this)}}.submit;let nr=t=>{let e=R(Xr,t);return e!==null&&R(Vr,e[1]??\"\")!==null};m.windowOpen===\"enforce\"&&(h.open={open(t,e,n){let o=t===void 0?\"\":`${t}`,r=e===void 0?\"_blank\":`${e}`,c=n===void 0?\"\":`${n}`,i=U(o,pt(g));if(!C(i))return we(h,o,r,c);let d={target:yt?\"\":lt(r||\"_blank\",wt),noReferrer:nr(c)||nt(),replaces:!1};return d.target===\"\"?Dt(()=>z(i,\"navigate\",d)):z(i,\"navigate\",d),null}}.open);let or=p(Element.prototype.attachShadow),rr=u(ShadowRoot.prototype,\"mode\"),rt=(t,e)=>{let n=Object.getOwnPropertyDescriptor(t,e);return n?.get?p(n.get):void 0},qt=rt(ShadowRoot.prototype,\"clonable\"),Ye=rt(ShadowRoot.prototype,\"delegatesFocus\"),Xe=rt(ShadowRoot.prototype,\"serializable\"),Ve=rt(ShadowRoot.prototype,\"slotAssignment\"),Je=rt(ShadowRoot.prototype,\"customElementRegistry\"),sr=h.customElements,cr=Boolean,lr=Node.prototype.cloneNode,ir=Document.prototype.importNode,Qe=HTMLElement.prototype.attachInternals,X=u(Node.prototype,\"firstChild\"),ar=u(Node.prototype,\"lastChild\"),gt=u(Node.prototype,\"nextSibling\"),pr=p(Node.prototype.contains),Ze=u(Node.prototype,\"nodeName\"),ur=u(Element.prototype,\"shadowRoot\"),tn=u(HTMLTemplateElement.prototype,\"content\"),fr=p(Element.prototype.matches),zt=t=>{try{return ur(t)}catch{return null}},en=t=>O(t)===\"template\"&&J(t)===xn,dr=t=>{try{return!fr(t,\":defined\")}catch{return!1}},yr=t=>{let e={__proto__:null,mode:\"closed\",clonable:!0};if(Ye&&(e.delegatesFocus=Ye(t)),Xe&&(e.serializable=Xe(t)),Ve&&(e.slotAssignment=Ve(t)),Je){let n=Je(t);n!==sr&&(e.customElementRegistry=n)}return e},Gt=new F,nn=new Ct,Yt=!1,W,Xt=new Ct,on=(t,e)=>{let n=e,o=!1;if(qt&&e!==null&&(typeof e==\"object\"||typeof e==\"function\")){let c=`${e.mode}`,i=cr(e.clonable);o=i&&c===\"closed\",n={__proto__:e,mode:c,clonable:i&&!o}}let r=or(t,n);return x(r,\"submit\",jt,!0),rr(r)===\"closed\"&&(x(r,\"click\",ze,!0),x(r,\"auxclick\",ze,!0),x(r,\"focusin\",mt,!0)),o&&(et(Gt,t,r),Mt(nn,r),Yt=!0),r},rn=(t,e,n)=>{let o;try{o=on(e,yr(t))}catch{return}for(let r=X(t);r;r=gt(r))Ot(o,n(r))},sn=(t,e,n,o=X(t))=>{for(let r=o,c=X(e);r&&c;)n(r,c),r=gt(r),c=gt(c)},hr=(t,e,n)=>{let o={__proto__:null},r=0;for(let i=t,d=L(i)||Y(i);d;i=d,d=L(i)||Y(i))o[r]=i,r+=1;let c=e;for(;c&&r>0;){r-=1;let i=o[r],d=L(i),y=null;d?n(c,d,(s,l)=>{l===i&&(y=s)}):y=zt(c),c=y}return c},cn=t=>{if(!W||!dr(t)||dt(Xt,t))return;let e=hr(t,W.source,W.pairs),n=e&&H(Gt,e);n&&O(t)===Nt(e)&&J(t)===J(e)&&(Mt(Xt,t),rn(n,t,W.cloneChild))},mr={attachShadow(t){return cn(this),on(this,t)}}.attachShadow;if(Element.prototype.attachShadow=mr,Qe&&(HTMLElement.prototype.attachInternals={attachInternals(...t){return cn(this),k(Qe,this,t)}}.attachInternals),qt){let{configurable:t,enumerable:e}=Object.getOwnPropertyDescriptor(ShadowRoot.prototype,\"clonable\");be(ShadowRoot.prototype,\"clonable\",{__proto__:null,configurable:t,enumerable:e,get:Object.getOwnPropertyDescriptor({get clonable(){return dt(nn,this)||qt(this)}},\"clonable\").get})}let gr=(t,e,n,o,r)=>{let c={__proto__:null},i=0,d=(y,s)=>{c[i]=y,c[i+1]=s,i+=2};for(r?d(t,e):o(t,e,d);i>0;){i-=2;let y=c[i],s=c[i+1];if(Ze(y)===Ze(s)){let l=H(Gt,y);l&&!dt(Xt,s)&&rn(l,s,n),o(y,s,d),en(y)&&en(s)&&d(tn(y),tn(s));let f=zt(y),a=zt(s);f&&a&&d(f,a)}}},Vt=(t,e,n,o,r,c=sn,i=!0)=>{if(!Yt)return k(t,e,n);let d=W;W={__proto__:null,source:o,cloneChild:r,pairs:c};let y;try{y=k(t,e,n)}finally{W=d}return gr(o,y,r,c,i),y},Jt={cloneNode(...t){return Vt(lr,this,t,this,e=>k(Jt,e,[!0]))}}.cloneNode;Node.prototype.cloneNode=Jt;let ln={importNode(...t){return Vt(ir,this,t,t[0],e=>k(ln,this,[e,!0]))}}.importNode;Document.prototype.importNode=ln;let _r=u(Range.prototype,\"startContainer\"),Er=u(Range.prototype,\"startOffset\"),wr=u(Range.prototype,\"endContainer\"),Tr=u(Range.prototype,\"commonAncestorContainer\"),Rr=Range.prototype.cloneContents,Sr=Range.prototype.extractContents,an=(t,e)=>{if(t===e||!pr(t,e))return null;let n=e;for(;L(n)!==t;)n=L(n);return n},br=(t,e)=>{let n=X(t);for(let o=e;n&&o>0;o-=1)n=gt(n);return n},pn=(t,e,n,o)=>{if(!Yt)return k(t,e,n);let r=_r(e),c=Er(e),i=wr(e),d=(y,s,l)=>{let f=an(y,r),a=an(y,i);if(o&&(f||a||y===r||y===i)){let E=X(s),_=ar(s);f&&E&&l(f,E),a&&_&&l(a,_);return}sn(y,s,l,y===r?br(y,c):f??X(y))};return Vt(t,e,n,Tr(e),y=>k(Jt,y,[!0]),d,!1)};Range.prototype.cloneContents={cloneContents(...t){return pn(Rr,this,t,!1)}}.cloneContents,Range.prototype.extractContents={extractContents(...t){return pn(Sr,this,t,!0)}}.extractContents;let Or=typeof TrustedHTML==\"function\"?p(TrustedHTML.prototype.toString):void 0,Nr=h.trustedTypes,xr=typeof TrustedTypePolicyFactory==\"function\"?p(TrustedTypePolicyFactory.prototype.createPolicy):void 0,kr=typeof TrustedTypePolicy==\"function\"?p(TrustedTypePolicy.prototype.createHTML):void 0,st,Qt,Cr=t=>{if(st===void 0)try{st=xr(Nr,Qr,{__proto__:null,createHTML:e=>{if(e!==Qt)throw new TypeError(\"The exit interstitial policy makes only the markup that the guard opened.\");return e}})}catch{st=null}if(st){Qt=t;try{return kr(st,t)}catch{return}finally{Qt=void 0}}},un=(t,e)=>Jr[t]===!0||e&&t===\"noscript\",Mr=t=>{let e=\"\",n=0;Rt.lastIndex=0;for(let o=R(Rt,t);o;o=R(Rt,t)){let r=o[1]?Re(o[1],16):Re(o[2],10);e+=`${B(t,n,o.index)}${r<128?Ro(r):\"\\uFFFD\"}`,n=Rt.lastIndex}return A(e+B(t,n))===\"closed\"},Pr=(t,e,n)=>{if(n===\"script\"){let o=0;Tt.lastIndex=e;for(let r=R(Tt,t);r;r=R(Tt,t))if(r[1]===\"/\"){if(o<2)return r.index;o=1}else r[1]===\"\"?o=o===1?2:o:r[0]===\"-->\"?o=0:(o=o||1,Tt.lastIndex=r.index+2)}else if(n!==\"plaintext\"){se.lastIndex=e;for(let o=R(se,t);o;o=R(se,t))if(A(o[1])===n)return o.index}return-1},Ir=(t,e,n)=>{let o=!0,r;try{r=Or(t)}catch{o=!1,r=`${t}`}let c={__proto__:null},i=!1,d=(_,b)=>{let w=!b;$.lastIndex=_;for(let D=R($,r);D;D=R($,r)){if(D[2])return $.lastIndex;if(!w&&A(D[3])===\"shadowrootmode\"){w=!0;let te=D[4]??D[5]??D[6];if(te!==void 0&&Mr(te)){let mn=r[$.lastIndex-1],gn=D[6]===void 0&&(mn==='\"'||mn===\"'\")?$.lastIndex-1:$.lastIndex;c[gn-te.length]=gn,i=!0}}}return-1},y=un(e,n)?0:-1,s=y===0||kn[e]?-1:0,l;for(;s>=0;){l&&(s=Pr(r,s,l),l=void 0),ne.lastIndex=s;let _=s<0?null:R(ne,r);if(!_)break;if(s=ne.lastIndex,_[1])r[s]===\">\"?s+=1:r[s]===\"-\"&&r[s+1]===\">\"?s+=2:(oe.lastIndex=s,s=R(oe,r)?oe.lastIndex:-1);else if(_[2])re.lastIndex=s,s=R(re,r)?re.lastIndex:-1;else{let b=A(_[4]),w=_[3]===\"\";if(s=d(s,w&&b===\"template\"),w&&un(b,n)){y=s;break}l=w&&kn[b]?b:void 0}}if(y>=0){it.lastIndex=y;for(let _=R(it,r);_;_=R(it,r))d(it.lastIndex-1,!0),it.lastIndex=_.index+1}if(!i)return o?t:r;let f=\"\",a=0;for(St.lastIndex=0;R(St,r);){let _=c[St.lastIndex];_!==void 0&&(f+=`${B(r,a,St.lastIndex)}open`,a=_)}let E=f+B(r,a);return o?Cr(E)??t:E},Lr=t=>{try{return J(t)===xn?Nt(t):\"svg\"}catch{return}},Dr=[[Element.prototype,\"setHTMLUnsafe\",!0],[ShadowRoot.prototype,\"setHTMLUnsafe\",!0],[Document,\"parseHTMLUnsafe\",!1],[Element.prototype,\"setHTML\",!0],[ShadowRoot.prototype,\"setHTML\",!0],[Document,\"parseHTML\",!1]];for(let[t,e,n]of Dr){let o=t[e];typeof o==\"function\"&&(t[e]={[e](...r){return r.length>0&&(r[0]=Ir(r[0],Lr(this),n)),k(o,this,r)}}[e])}let _t=()=>{S&&x(S,\"navigate\",Po,!0),q(h,\"click\",Ft,!0),q(h,\"auxclick\",Ft,!0),q(h,\"submit\",jt,!0),q(h,\"formdata\",zo,!0),q(h,\"click\",mt,!0),q(h,\"focusin\",mt,!0)};_t();let N=Reflect.apply,vr=Document.prototype.open,Zt=Document.prototype.write,Ar=Document.prototype.writeln,V=h.trustedTypes,fn=V?.emptyHTML??\"\",dn=g.implementation.createDocument(null,null,null),Fr=u(DOMException.prototype,\"name\"),yn=t=>{try{return Fr(t)===\"InvalidStateError\"}catch{return!1}},Hr=(t,e,n)=>{try{N(e,dn,n)}catch(o){if(!yn(o))throw o}try{N(Zt,t,[fn])}finally{_t()}return N(e,t,n)},Ur=()=>{let t=Reflect.get,e=Proxy,n=typeof V?.isHTML==\"function\"?p(V.isHTML):void 0,o=s=>{let l=[];for(let f=0;f<s.length;f+=1){let a=s[f];tt(l,n&&n(V,a)?a:`${a}`)}return l},r,c=(s,l)=>{if(s.length!==l.length)return!1;for(let f=0;f<s.length;f+=1)if(s[f]!==l[f])return!1;return!0},i=s=>(...l)=>{let f=r;if(r=void 0,f?.replays)return c(f.args,l)?f.value:N(s,void 0,l);if(!f)return N(s,void 0,l);try{let a=N(s,void 0,l);f.value=a==null?a:`${a}`}catch(a){throw f.threw=!0,a}return f.args=l,f.value},d=s=>s===null||typeof s!=\"object\"&&typeof s!=\"function\"?s:new e({__proto__:null},{__proto__:null,get(l,f){let a=t(s,f);return f===\"createHTML\"&&typeof a==\"function\"?i(a):a}}),y=h.TrustedTypePolicyFactory;if(V&&typeof y==\"function\"){let s=y.prototype,l=s.createPolicy,f={createPolicy(...a){if(this!==V||a.length===0)return N(l,this,a);let E=`${a[0]}`,_=a.length>1?a[1]:void 0;return N(l,this,[E,E===\"default\"?d(_):_])}};Object.defineProperty(s,\"createPolicy\",{...Object.getOwnPropertyDescriptor(s,\"createPolicy\"),value:f.createPolicy})}return(s,l,f)=>{let a=o(f),E={__proto__:null,replays:!1,threw:!1,args:void 0,value:void 0};r=E;try{N(l,dn,a)}catch(_){if(E.threw||!yn(_))throw _}finally{r=void 0}try{N(Zt,s,[fn])}finally{_t()}E.args&&(E.replays=!0,r=E);try{return N(l,s,a)}finally{r=void 0}}},hn=m.writeOnce===!0?Ur():Hr,Wr={open(...t){try{return N(vr,this,t)}finally{_t()}},write(...t){return hn(this,Zt,t)},writeln(...t){return hn(this,Ar,t)}};for(let t of[\"open\",\"write\",\"writeln\"])Object.defineProperty(Document.prototype,t,{...Object.getOwnPropertyDescriptor(Document.prototype,t),value:Wr[t]})}Cn({\"site\":\"yogi-bare.co.uk\",\"exitPath\":\"\\/url\"});})();",
+          "//# sourceURL=exit-interstitial.js",
+          "</script>",
+          "<meta charset=\"UTF-8\">",
+          "<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">",
+          "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"theme-color\" content=\"#5b1d10\">",
+          "<link rel=\"canonical\" href=\"https://www.yogi-bare.co.uk/products/the-original-paws-sticky-grip-yoga-mat-midnight-black\">",
+          "<!-- ======================= Broadcast Theme V8.1.0 ========================= -->",
+          "<link rel=\"icon\" type=\"image/png\" href=\"//www.yogi-bare.co.uk/cdn/shop/files/yogibare_logos_star-01_-_Copy.png?crop=center&height=32&v=1691682626&width=32\">",
+          "<link rel=\"preconnect\" href=\"https://fonts.shopifycdn.com\" crossorigin><!-- Title and description ================================================ -->",
+          "<title>",
+          "Shop The Original Paws Sticky Grip Yoga Mat | Midnight Black | Yogi Bare",
+          "</title>",
+          "<meta name=\"description\" content=\"Shop the Yogi Bare Midnight Black Paws Yoga Mat pairs an ultra grip non slip surface with 4 mm of joint supportive cushioning and alignment markings to guide your practice.\">",
+          "<meta property=\"og:site_name\" content=\"Yogi Bare\">",
+          "<meta property=\"og:url\" content=\"https://www.yogi-bare.co.uk/products/the-original-paws-sticky-grip-yoga-mat-midnight-black\">",
+          "<meta property=\"og:title\" content=\"Shop The Original Paws Sticky Grip Yoga Mat | Midnight Black | Yogi Bare\">",
+          "<meta property=\"og:type\" content=\"product\">",
+          "<meta property=\"og:description\" content=\"Shop the Yogi Bare Midnight Black Paws Yoga Mat pairs an ultra grip non slip surface with 4 mm of joint supportive cushioning and alignment markings to guide your practice.\"><meta property=\"og:image\" content=\"http://www.yogi-bare.co.uk/cdn/shop/files/EverGrip_Minimal_Ships_From.webp?v=1796172759\">",
+          "<meta property=\"og:image:secure_url\" content=\"https://www.yogi-bare.co.uk/cdn/shop/files/EverGrip_Minimal_Ships_From.webp?v=1796172759\">",
+          "<meta property=\"og:image:width\" content=\"3334\">",
+          "<meta property=\"og:image:height\" content=\"3334\"><meta property=\"og:price:amount\" content=\"70.00\">",
+          "<meta property=\"og:price:currency\" content=\"USD\"><meta name=\"twitter:card\" content=\"summary_large_image\">",
+          "<meta name=\"twitter:title\" content=\"Shop The Original Paws Sticky Grip Yoga Mat | Midnight Black | Yogi Bare\">",
+          "<meta name=\"twitter:description\" content=\"Shop the Yogi Bare Midnight Black Paws Yoga Mat pairs an ultra grip non slip surface with 4 mm of joint supportive cushioning and alignment markings to guide your practice.\">",
+          "<!-- CSS ================================================================== -->",
+          "<link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/figtree/figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n5.ad5b4b72b59a00358afc706450c864c3c8323842.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/libre_caslon_text/librecaslontext_i4.6006c7d91a651dda74488d42fbeedf5e4d6b59ef.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2\" type=\"font/woff2\" crossorigin><link href=\"//www.yogi-bare.co.uk/cdn/shop/t/116/assets/theme.css?v=16727466340529793661794842448\" rel=\"stylesheet\" type=\"text/css\" media=\"all\" />",
+          "<!-- Theme Javascript ============================================================== -->",
+          "<!-- Shopify app scripts =========================================================== -->"
+        ],
+        "confidence": 0.8500000000000001
+      }
+    ],
+    "shopifyId": 7911519649930,
+    "shopifyHandle": "the-original-paws-sticky-grip-yoga-mat-midnight-black",
+    "shopifyVendor": "Yogi Bare",
+    "shopifyProductType": "Yoga Mat",
+    "shopifyTags": [
+      "_Bestseller",
+      "LIVE",
+      "Mat",
+      "review-the-original-paws",
+      "Ships From",
+      "wholesale"
+    ],
+    "shopifyCreatedAt": "2024-02-27T10:55:58+00:00",
+    "shopifyPublishedAt": "2025-08-14T19:07:55+01:00",
+    "shopifyUpdatedAt": "2026-12-30T23:53:07+00:00",
+    "variantsCount": 1,
+    "minPrice": 70,
+    "maxPrice": 70,
+    "variantPriceValues": [
+      70
+    ],
+    "priceCurrency": "USD",
+    "minGrams": 2300,
+    "maxGrams": 2300,
+    "variantGramsValues": [
+      2300
+    ],
+    "variantGramsZeroOrMissingCount": 0,
+    "variantGramsCoverage": 1,
+    "variantGramsAllZeroOrMissing": false,
+    "isAvailable": false,
+    "thicknessMmMin": 4,
+    "thicknessMmMax": 4,
+    "thicknessMmx10Values": [
+      40
+    ],
+    "shopifyOptions": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/EverGrip_Minimal_Ships_From.webp?v=1796172759",
+        "width": 3334,
+        "height": 3334,
+        "position": 1
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Midnight_Black_Web_13.jpg?v=1771083746",
+        "width": 1920,
+        "height": 1920,
+        "position": 2
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/YB-Midnight.jpg?v=1771083746",
+        "width": 2000,
+        "height": 2000,
+        "position": 3
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Midnight_Black_Web_12.jpg?v=1771083746",
+        "width": 1920,
+        "height": 1920,
+        "position": 4
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Midnight_Black_Website_3.jpg?v=1771083746",
+        "width": 1920,
+        "height": 1920,
+        "position": 5
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Midnight_Black_Web_11.jpg?v=1771083746",
+        "width": 1920,
+        "height": 1920,
+        "position": 6
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Midnight_Black_Website_6_copy.jpg?v=1771083746",
+        "width": 1920,
+        "height": 1920,
+        "position": 7
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Midnight_Black_Website_1_a5ebe7a7-7f61-43c4-ac8a-88d616e5b000.jpg?v=1771083746",
+        "width": 1920,
+        "height": 1920,
+        "position": 8
+      }
+    ]
+  },
+  {
+    "brandId": "",
+    "brandSlug": "yogibare",
+    "name": "Studio Grade Midnight Black Yoga Mat",
+    "slug": "yogibare-evergrip-non-slip-matte-yoga-mat-midnight-black",
+    "titleOriginal": "Studio Grade Midnight Black Yoga Mat",
+    "seriesKey": "yogibare:evergrip",
+    "seriesName": "EverGrip",
+    "seriesConfidence": 0.95,
+    "seriesVersion": "series-manual-v1",
+    "thickness": {
+      "value": 4,
+      "unit": "mm",
+      "source": "description",
+      "originalText": "4 mm"
+    },
+    "texture": "Grippy",
+    "textures": [
+      "Grippy"
+    ],
+    "textureSource": "tags",
+    "textureConfidence": 0.75,
+    "features": [
+      "Eco-Friendly",
+      "Non-Slip"
+    ],
+    "productPageSections": [
+      {
+        "heading": "Details",
+        "items": [
+          "details:e,plan:void 0,done:!1};n=r,et(At,t,r),Se(h,()=>{let{plan:c}=r;r.done=!0,r.plan=void 0,Oe(At,t),c?.()},0)}let o=K(t);for(let r=0;r<o.length;r+=1){let c=o[r],i=O(c);if(i===\"button\"||i===\"input\"){et(ve,c,n);return}}},Ft=(t,e)=>{if(e&&at(t))return;let n=pe(t),o=vt(t);if(!o||n===\"auxclick\"&&o.button!==1)return;n===\"click\"&&Ae(t,o);let r=Io(t);!r||!C(U(r.href,pt(g)))||De(t,n,Ho(r.node,n,o))},ot=(t,e,n,o)=>(e?T(e,n):null)??T(t,o),Ht=(t,e)=>A(ot(t,e,\"formmethod\",\"method\")??\"\"),Uo=(t,e,n)=>lt(ot(t,e,\"formtarget\",\"target\")??Ce(),n),Ut=(t,e)=>{let n=ot(t,e,\"formaction\",\"action\");return n?U(n,pt(g)):U(oo(g))},Fe=(t,e)=>{let n=Ht(t,e);if(n===\"post\"||n===\"dialog\")return;let o=Ut(t,e);return o&&(o.protocol===\"https:\"||o.protocol===\"http:\")?o:void 0},He=(t,e)=>{if(Ht(t,e)!==\"post\")return;let n=Ut(t,e);return n&&(n.protocol===\"https:\"||n.protocol===\"http:\")?n:void 0},Ue=(t,e)=>{let n=Fe(t,e);if(C(n))return n;let o=Pt?He(t,e):void 0;return C(o)?o:void 0},We=(t,e)=>{if((e&&(O(e)===\"button\"?de:ye)(e))===t)try{return new ce(t,e)}catch{}return new ce(t)},Wt=t=>{let e=\"\",n=0;for(let o=0;o<t.length;o+=1){let r=Te(t,o);(r===13||r===10)&&(e+=`${B(t,n,o)}\\r",
+          "`,r===13&&Te(t,o+1)===10&&(o+=1),n=o+1)}return n===0?t:e+B(t,n)},Wo=t=>{try{return Wt($n(t))}catch{return\"\"}},$o=(t,e,n)=>{let o;try{o=We(t,e)}catch{return}try{let r=new P(n.href),c=new Dn;return le(o,(i,d)=>{Wn(c,Wt(d),typeof i==\"string\"?Wt(i):Wo(i))}),Ln(r,`?${Un(c)}`),U(bt(r))??n}catch{return n}},jo=(t,e)=>{let n=[],o=!0;try{le(We(t,e),(r,c)=>{typeof r!=\"string\"&&!j&&(o=!1),tt(n,[c,r])})}catch{return}return o?n:void 0},Ko=(t,e)=>{let n;if(typeof e!=\"string\"){n=Z(g,\"input\");let o=new j;Fn(vn(o),e),I(n,\"type\",\"file\"),Hn(n,An(o))}else e!==\"UTF-8\"&&A(t)===\"_charset_\"?(n=Z(g,\"textarea\"),mo(n,e)):(n=Z(g,\"input\"),I(n,\"type\",\"hidden\"),I(n,\"value\",e));return I(n,\"name\",t),n},$t=null,Bo=(t,e)=>{let n=Z(g,\"form\");for(let o=0;o<t.length;o+=2)t[o+1]!==null&&I(n,t[o],t[o+1]);for(let o=0;o<e.length;o+=1)Ot(n,Ko(e[o][0],e[o][1]));$t=n;try{Ot(ro(g),n),_e(n)}finally{$t=null,Qn(n)}},qo=t=>{if(!(!t||O(t)===\"input\"&&A(T(t,\"type\")??\"\")===\"image\"))return T(t,\"value\")??void 0},zo=t=>{ue(t)===$t&&ae(t)},$e=(t,e,n)=>{if(!Q(t))return G;if(Ht(t,e)===\"dialog\"){let l=Ee&&go(t,\"dialog\"),f=qo(e);return{__proto__:null,go:()=>(l&&Ee(l,f),!1)}}let r=Fe(t,e),c=Uo(t,e,n);if(C(r)){let l={target:yt?\"\":c,noReferrer:Et(T(t,\"rel\"),null,nt()),replaces:!1},f=$o(t,e,r);return f&&Q(t)?{__proto__:null,here:l.target===\"\",go:()=>(z(f,\"submit\",l),l.target===\"\")}:G}let i=Pt?He(t,e):void 0;if(C(i)){let l={target:yt?\"\":c,noReferrer:Et(T(t,\"rel\"),null,nt()),replaces:!1};return Q(t)?{__proto__:null,here:l.target===\"\",go:()=>(z(i,\"submit\",l),l.target===\"\")}:G}let d=Ut(t,e);if(!d)return G;let y=[\"action\",d.href,\"method\",ot(t,e,\"formmethod\",\"method\"),\"enctype\",ot(t,e,\"formenctype\",\"enctype\"),\"target\",c||\"_self\",\"accept-charset\",T(t,\"accept-charset\"),\"rel\",T(t,\"rel\")],s=jo(t,e);return s&&Q(t)?{__proto__:null,go:()=>(Bo(y,s),c===\"\")}:G},Go=(t,e,n)=>({__proto__:null,plan:()=>$e(t,e,n)}),je=new F,jt=t=>{if(!t.isTrusted)return;let e=H(je,t);if(e){e();return}let n=ue(t);if(O(n)!==\"form\"||ut(n)!==g)return;let o=fe?fe(t):null;if(!Ue(n,o))return;let r=o?H(ve,o):void 0,c=r&&!r.done?r:void 0;De(t,\"submit\",Go(n,o,c?.details??wt),c,je)},Y=t=>{try{return so(t)}catch{return null}},Yo=t=>{try{return co(t)}catch{try{return lo(t)}catch{return null}}},Xo=(t,e,n)=>{let o=Yo(t);if(o)return o;let r=L(t);return r===null&&(n||t!==e)?Y(t):r},Kt=t=>{try{return O(t)!==\"fieldset\"&&uo(t,\":disabled\")}catch{return!1}},Vo=t=>{try{let e=O(t);if(e===\"summary\"){let o=L(t);return O(o)===\"details\"&&po(o,\":scope > summary\")===t}if(e===\"button\"){let o=ao(t);return(o===\"submit\"||o===\"reset\")&&de(t)!==null&&!Kt(t)}let n=e===\"input\"?io(t):\"\";return n===\"submit\"||n===\"image\"||n===\"reset\"?ye(t)!==null&&!Kt(t):n===\"checkbox\"||n===\"radio\"||n===\"file\"||n===\"color\"}catch{return!1}},Jo=(t,e,n)=>{let o,r;try{o=ut(t),r=ft(t)}catch{return}if(!(o!==g||(n?ft(t,Yr):r)===g))for(let c=t;c!==null;){let i=O(c);if(i===\"a\"||i===\"area\")return i===\"a\"||Q(c)?c:void 0;if(!e||Vo(c))return;c=Xo(c,r,n)}},Ke=t=>{t.here?Dt(t.go):t.go()},Be=(t,e,n,o)=>{let r=Jo(t,e,n);return!r||!C(Ie(r))?!1:(Ke(Le(r,\"click\",o)),!0)},Qo=t=>{if(at(t))return;let e=vt(t);e&&Ae(t,e)},qe=t=>{Y(t)!==null&&(x(t,\"submit\",jt,!0),x(t,\"click\",Qo,!0))},Bt=t=>{try{for(let e=ft(t);Y(e)!==null;e=ft(Y(e)))qe(e)}catch{}},Zo=t=>{try{return L(t)===null}catch{return!1}},mt=t=>{let e=K(t);for(let n=0;n<e.length;n+=1)Zo(e[n])&&qe(e[n])},tr=t=>{try{return ut(K(t)[0])===g}catch{return!1}},ze=t=>{tr(t)&&(mt(t),Ft(t,!0))},Ge=HTMLFormElement.prototype.requestSubmit;typeof Ge==\"function\"&&(HTMLFormElement.prototype.requestSubmit={requestSubmit(...t){return Bt(this),k(Ge,this,t)}}.requestSubmit);let er=t=>{try{return pe(t)}catch{return}};HTMLElement.prototype.click={click(){Bt(this),(Kt(this)||!Be(this,!0,!0,wt))&&ge(this)}}.click,EventTarget.prototype.dispatchEvent={dispatchEvent(t){if(er(t)===\"click\"&&(Bt(this),!at(t))){let e=vt(t);if(e&&Be(this,fo(t),yo(t),e))return!0}return ho(this,t)}}.dispatchEvent,HTMLFormElement.prototype.submit={submit(){let t=O(this)===\"form\"&&ut(this)===g&&Ue(this,null)?$e(this,null,wt):void 0;if(t){Ke(t);return}_e(this)}}.submit;let nr=t=>{let e=R(Xr,t);return e!==null&&R(Vr,e[1]??\"\")!==null};m.windowOpen===\"enforce\"&&(h.open={open(t,e,n){let o=t===void 0?\"\":`${t}`,r=e===void 0?\"_blank\":`${e}`,c=n===void 0?\"\":`${n}`,i=U(o,pt(g));if(!C(i))return we(h,o,r,c);let d={target:yt?\"\":lt(r||\"_blank\",wt),noReferrer:nr(c)||nt(),replaces:!1};return d.target===\"\"?Dt(()=>z(i,\"navigate\",d)):z(i,\"navigate\",d),null}}.open);let or=p(Element.prototype.attachShadow),rr=u(ShadowRoot.prototype,\"mode\"),rt=(t,e)=>{let n=Object.getOwnPropertyDescriptor(t,e);return n?.get?p(n.get):void 0},qt=rt(ShadowRoot.prototype,\"clonable\"),Ye=rt(ShadowRoot.prototype,\"delegatesFocus\"),Xe=rt(ShadowRoot.prototype,\"serializable\"),Ve=rt(ShadowRoot.prototype,\"slotAssignment\"),Je=rt(ShadowRoot.prototype,\"customElementRegistry\"),sr=h.customElements,cr=Boolean,lr=Node.prototype.cloneNode,ir=Document.prototype.importNode,Qe=HTMLElement.prototype.attachInternals,X=u(Node.prototype,\"firstChild\"),ar=u(Node.prototype,\"lastChild\"),gt=u(Node.prototype,\"nextSibling\"),pr=p(Node.prototype.contains),Ze=u(Node.prototype,\"nodeName\"),ur=u(Element.prototype,\"shadowRoot\"),tn=u(HTMLTemplateElement.prototype,\"content\"),fr=p(Element.prototype.matches),zt=t=>{try{return ur(t)}catch{return null}},en=t=>O(t)===\"template\"&&J(t)===xn,dr=t=>{try{return!fr(t,\":defined\")}catch{return!1}},yr=t=>{let e={__proto__:null,mode:\"closed\",clonable:!0};if(Ye&&(e.delegatesFocus=Ye(t)),Xe&&(e.serializable=Xe(t)),Ve&&(e.slotAssignment=Ve(t)),Je){let n=Je(t);n!==sr&&(e.customElementRegistry=n)}return e},Gt=new F,nn=new Ct,Yt=!1,W,Xt=new Ct,on=(t,e)=>{let n=e,o=!1;if(qt&&e!==null&&(typeof e==\"object\"||typeof e==\"function\")){let c=`${e.mode}`,i=cr(e.clonable);o=i&&c===\"closed\",n={__proto__:e,mode:c,clonable:i&&!o}}let r=or(t,n);return x(r,\"submit\",jt,!0),rr(r)===\"closed\"&&(x(r,\"click\",ze,!0),x(r,\"auxclick\",ze,!0),x(r,\"focusin\",mt,!0)),o&&(et(Gt,t,r),Mt(nn,r),Yt=!0),r},rn=(t,e,n)=>{let o;try{o=on(e,yr(t))}catch{return}for(let r=X(t);r;r=gt(r))Ot(o,n(r))},sn=(t,e,n,o=X(t))=>{for(let r=o,c=X(e);r&&c;)n(r,c),r=gt(r),c=gt(c)},hr=(t,e,n)=>{let o={__proto__:null},r=0;for(let i=t,d=L(i)||Y(i);d;i=d,d=L(i)||Y(i))o[r]=i,r+=1;let c=e;for(;c&&r>0;){r-=1;let i=o[r],d=L(i),y=null;d?n(c,d,(s,l)=>{l===i&&(y=s)}):y=zt(c),c=y}return c},cn=t=>{if(!W||!dr(t)||dt(Xt,t))return;let e=hr(t,W.source,W.pairs),n=e&&H(Gt,e);n&&O(t)===Nt(e)&&J(t)===J(e)&&(Mt(Xt,t),rn(n,t,W.cloneChild))},mr={attachShadow(t){return cn(this),on(this,t)}}.attachShadow;if(Element.prototype.attachShadow=mr,Qe&&(HTMLElement.prototype.attachInternals={attachInternals(...t){return cn(this),k(Qe,this,t)}}.attachInternals),qt){let{configurable:t,enumerable:e}=Object.getOwnPropertyDescriptor(ShadowRoot.prototype,\"clonable\");be(ShadowRoot.prototype,\"clonable\",{__proto__:null,configurable:t,enumerable:e,get:Object.getOwnPropertyDescriptor({get clonable(){return dt(nn,this)||qt(this)}},\"clonable\").get})}let gr=(t,e,n,o,r)=>{let c={__proto__:null},i=0,d=(y,s)=>{c[i]=y,c[i+1]=s,i+=2};for(r?d(t,e):o(t,e,d);i>0;){i-=2;let y=c[i],s=c[i+1];if(Ze(y)===Ze(s)){let l=H(Gt,y);l&&!dt(Xt,s)&&rn(l,s,n),o(y,s,d),en(y)&&en(s)&&d(tn(y),tn(s));let f=zt(y),a=zt(s);f&&a&&d(f,a)}}},Vt=(t,e,n,o,r,c=sn,i=!0)=>{if(!Yt)return k(t,e,n);let d=W;W={__proto__:null,source:o,cloneChild:r,pairs:c};let y;try{y=k(t,e,n)}finally{W=d}return gr(o,y,r,c,i),y},Jt={cloneNode(...t){return Vt(lr,this,t,this,e=>k(Jt,e,[!0]))}}.cloneNode;Node.prototype.cloneNode=Jt;let ln={importNode(...t){return Vt(ir,this,t,t[0],e=>k(ln,this,[e,!0]))}}.importNode;Document.prototype.importNode=ln;let _r=u(Range.prototype,\"startContainer\"),Er=u(Range.prototype,\"startOffset\"),wr=u(Range.prototype,\"endContainer\"),Tr=u(Range.prototype,\"commonAncestorContainer\"),Rr=Range.prototype.cloneContents,Sr=Range.prototype.extractContents,an=(t,e)=>{if(t===e||!pr(t,e))return null;let n=e;for(;L(n)!==t;)n=L(n);return n},br=(t,e)=>{let n=X(t);for(let o=e;n&&o>0;o-=1)n=gt(n);return n},pn=(t,e,n,o)=>{if(!Yt)return k(t,e,n);let r=_r(e),c=Er(e),i=wr(e),d=(y,s,l)=>{let f=an(y,r),a=an(y,i);if(o&&(f||a||y===r||y===i)){let E=X(s),_=ar(s);f&&E&&l(f,E),a&&_&&l(a,_);return}sn(y,s,l,y===r?br(y,c):f??X(y))};return Vt(t,e,n,Tr(e),y=>k(Jt,y,[!0]),d,!1)};Range.prototype.cloneContents={cloneContents(...t){return pn(Rr,this,t,!1)}}.cloneContents,Range.prototype.extractContents={extractContents(...t){return pn(Sr,this,t,!0)}}.extractContents;let Or=typeof TrustedHTML==\"function\"?p(TrustedHTML.prototype.toString):void 0,Nr=h.trustedTypes,xr=typeof TrustedTypePolicyFactory==\"function\"?p(TrustedTypePolicyFactory.prototype.createPolicy):void 0,kr=typeof TrustedTypePolicy==\"function\"?p(TrustedTypePolicy.prototype.createHTML):void 0,st,Qt,Cr=t=>{if(st===void 0)try{st=xr(Nr,Qr,{__proto__:null,createHTML:e=>{if(e!==Qt)throw new TypeError(\"The exit interstitial policy makes only the markup that the guard opened.\");return e}})}catch{st=null}if(st){Qt=t;try{return kr(st,t)}catch{return}finally{Qt=void 0}}},un=(t,e)=>Jr[t]===!0||e&&t===\"noscript\",Mr=t=>{let e=\"\",n=0;Rt.lastIndex=0;for(let o=R(Rt,t);o;o=R(Rt,t)){let r=o[1]?Re(o[1],16):Re(o[2],10);e+=`${B(t,n,o.index)}${r<128?Ro(r):\"\\uFFFD\"}`,n=Rt.lastIndex}return A(e+B(t,n))===\"closed\"},Pr=(t,e,n)=>{if(n===\"script\"){let o=0;Tt.lastIndex=e;for(let r=R(Tt,t);r;r=R(Tt,t))if(r[1]===\"/\"){if(o<2)return r.index;o=1}else r[1]===\"\"?o=o===1?2:o:r[0]===\"-->\"?o=0:(o=o||1,Tt.lastIndex=r.index+2)}else if(n!==\"plaintext\"){se.lastIndex=e;for(let o=R(se,t);o;o=R(se,t))if(A(o[1])===n)return o.index}return-1},Ir=(t,e,n)=>{let o=!0,r;try{r=Or(t)}catch{o=!1,r=`${t}`}let c={__proto__:null},i=!1,d=(_,b)=>{let w=!b;$.lastIndex=_;for(let D=R($,r);D;D=R($,r)){if(D[2])return $.lastIndex;if(!w&&A(D[3])===\"shadowrootmode\"){w=!0;let te=D[4]??D[5]??D[6];if(te!==void 0&&Mr(te)){let mn=r[$.lastIndex-1],gn=D[6]===void 0&&(mn==='\"'||mn===\"'\")?$.lastIndex-1:$.lastIndex;c[gn-te.length]=gn,i=!0}}}return-1},y=un(e,n)?0:-1,s=y===0||kn[e]?-1:0,l;for(;s>=0;){l&&(s=Pr(r,s,l),l=void 0),ne.lastIndex=s;let _=s<0?null:R(ne,r);if(!_)break;if(s=ne.lastIndex,_[1])r[s]===\">\"?s+=1:r[s]===\"-\"&&r[s+1]===\">\"?s+=2:(oe.lastIndex=s,s=R(oe,r)?oe.lastIndex:-1);else if(_[2])re.lastIndex=s,s=R(re,r)?re.lastIndex:-1;else{let b=A(_[4]),w=_[3]===\"\";if(s=d(s,w&&b===\"template\"),w&&un(b,n)){y=s;break}l=w&&kn[b]?b:void 0}}if(y>=0){it.lastIndex=y;for(let _=R(it,r);_;_=R(it,r))d(it.lastIndex-1,!0),it.lastIndex=_.index+1}if(!i)return o?t:r;let f=\"\",a=0;for(St.lastIndex=0;R(St,r);){let _=c[St.lastIndex];_!==void 0&&(f+=`${B(r,a,St.lastIndex)}open`,a=_)}let E=f+B(r,a);return o?Cr(E)??t:E},Lr=t=>{try{return J(t)===xn?Nt(t):\"svg\"}catch{return}},Dr=[[Element.prototype,\"setHTMLUnsafe\",!0],[ShadowRoot.prototype,\"setHTMLUnsafe\",!0],[Document,\"parseHTMLUnsafe\",!1],[Element.prototype,\"setHTML\",!0],[ShadowRoot.prototype,\"setHTML\",!0],[Document,\"parseHTML\",!1]];for(let[t,e,n]of Dr){let o=t[e];typeof o==\"function\"&&(t[e]={[e](...r){return r.length>0&&(r[0]=Ir(r[0],Lr(this),n)),k(o,this,r)}}[e])}let _t=()=>{S&&x(S,\"navigate\",Po,!0),q(h,\"click\",Ft,!0),q(h,\"auxclick\",Ft,!0),q(h,\"submit\",jt,!0),q(h,\"formdata\",zo,!0),q(h,\"click\",mt,!0),q(h,\"focusin\",mt,!0)};_t();let N=Reflect.apply,vr=Document.prototype.open,Zt=Document.prototype.write,Ar=Document.prototype.writeln,V=h.trustedTypes,fn=V?.emptyHTML??\"\",dn=g.implementation.createDocument(null,null,null),Fr=u(DOMException.prototype,\"name\"),yn=t=>{try{return Fr(t)===\"InvalidStateError\"}catch{return!1}},Hr=(t,e,n)=>{try{N(e,dn,n)}catch(o){if(!yn(o))throw o}try{N(Zt,t,[fn])}finally{_t()}return N(e,t,n)},Ur=()=>{let t=Reflect.get,e=Proxy,n=typeof V?.isHTML==\"function\"?p(V.isHTML):void 0,o=s=>{let l=[];for(let f=0;f<s.length;f+=1){let a=s[f];tt(l,n&&n(V,a)?a:`${a}`)}return l},r,c=(s,l)=>{if(s.length!==l.length)return!1;for(let f=0;f<s.length;f+=1)if(s[f]!==l[f])return!1;return!0},i=s=>(...l)=>{let f=r;if(r=void 0,f?.replays)return c(f.args,l)?f.value:N(s,void 0,l);if(!f)return N(s,void 0,l);try{let a=N(s,void 0,l);f.value=a==null?a:`${a}`}catch(a){throw f.threw=!0,a}return f.args=l,f.value},d=s=>s===null||typeof s!=\"object\"&&typeof s!=\"function\"?s:new e({__proto__:null},{__proto__:null,get(l,f){let a=t(s,f);return f===\"createHTML\"&&typeof a==\"function\"?i(a):a}}),y=h.TrustedTypePolicyFactory;if(V&&typeof y==\"function\"){let s=y.prototype,l=s.createPolicy,f={createPolicy(...a){if(this!==V||a.length===0)return N(l,this,a);let E=`${a[0]}`,_=a.length>1?a[1]:void 0;return N(l,this,[E,E===\"default\"?d(_):_])}};Object.defineProperty(s,\"createPolicy\",{...Object.getOwnPropertyDescriptor(s,\"createPolicy\"),value:f.createPolicy})}return(s,l,f)=>{let a=o(f),E={__proto__:null,replays:!1,threw:!1,args:void 0,value:void 0};r=E;try{N(l,dn,a)}catch(_){if(E.threw||!yn(_))throw _}finally{r=void 0}try{N(Zt,s,[fn])}finally{_t()}E.args&&(E.replays=!0,r=E);try{return N(l,s,a)}finally{r=void 0}}},hn=m.writeOnce===!0?Ur():Hr,Wr={open(...t){try{return N(vr,this,t)}finally{_t()}},write(...t){return hn(this,Zt,t)},writeln(...t){return hn(this,Ar,t)}};for(let t of[\"open\",\"write\",\"writeln\"])Object.defineProperty(Document.prototype,t,{...Object.getOwnPropertyDescriptor(Document.prototype,t),value:Wr[t]})}Cn({\"site\":\"yogi-bare.co.uk\",\"exitPath\":\"\\/url\"});})();",
+          "//# sourceURL=exit-interstitial.js",
+          "</script>",
+          "<meta charset=\"UTF-8\">",
+          "<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">",
+          "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"theme-color\" content=\"#5b1d10\">",
+          "<link rel=\"canonical\" href=\"https://www.yogi-bare.co.uk/products/evergrip-non-slip-matte-yoga-mat-midnight-black\">",
+          "<!-- ======================= Broadcast Theme V8.1.0 ========================= -->",
+          "<link rel=\"icon\" type=\"image/png\" href=\"//www.yogi-bare.co.uk/cdn/shop/files/yogibare_logos_star-01_-_Copy.png?crop=center&height=32&v=1691682626&width=32\">",
+          "<link rel=\"preconnect\" href=\"https://fonts.shopifycdn.com\" crossorigin><!-- Title and description ================================================ -->",
+          "<title>",
+          "Shop Studio Grade EverGrip Non Slip Matte Yoga Mat | Midnight Black | Yogi Bare",
+          "</title>",
+          "<meta name=\"description\" content=\"The Yogi Bare Studio Grade Yoga Mat in Midnight Black features ultra grip, 4 mm of firm cushioning and a hard-wearing matte surface that wipes clean.\">",
+          "<meta property=\"og:site_name\" content=\"Yogi Bare\">",
+          "<meta property=\"og:url\" content=\"https://www.yogi-bare.co.uk/products/evergrip-non-slip-matte-yoga-mat-midnight-black\">",
+          "<meta property=\"og:title\" content=\"Shop Studio Grade EverGrip Non Slip Matte Yoga Mat | Midnight Black | Yogi Bare\">",
+          "<meta property=\"og:type\" content=\"product\">",
+          "<meta property=\"og:description\" content=\"The Yogi Bare Studio Grade Yoga Mat in Midnight Black features ultra grip, 4 mm of firm cushioning and a hard-wearing matte surface that wipes clean.\"><meta property=\"og:image\" content=\"http://www.yogi-bare.co.uk/cdn/shop/files/EverGrip_Minimal_Ships_From.webp?v=1796172759\">",
+          "<meta property=\"og:image:secure_url\" content=\"https://www.yogi-bare.co.uk/cdn/shop/files/EverGrip_Minimal_Ships_From.webp?v=1796172759\">",
+          "<meta property=\"og:image:width\" content=\"3334\">",
+          "<meta property=\"og:image:height\" content=\"3334\"><meta property=\"og:price:amount\" content=\"72.00\">",
+          "<meta property=\"og:price:currency\" content=\"USD\"><meta name=\"twitter:card\" content=\"summary_large_image\">",
+          "<meta name=\"twitter:title\" content=\"Shop Studio Grade EverGrip Non Slip Matte Yoga Mat | Midnight Black | Yogi Bare\">",
+          "<meta name=\"twitter:description\" content=\"The Yogi Bare Studio Grade Yoga Mat in Midnight Black features ultra grip, 4 mm of firm cushioning and a hard-wearing matte surface that wipes clean.\">",
+          "<!-- CSS ================================================================== -->",
+          "<link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/figtree/figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n5.ad5b4b72b59a00358afc706450c864c3c8323842.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/libre_caslon_text/librecaslontext_i4.6006c7d91a651dda74488d42fbeedf5e4d6b59ef.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2\" type=\"font/woff2\" crossorigin><link rel=\"preload\" as=\"font\" href=\"//www.yogi-bare.co.uk/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2\" type=\"font/woff2\" crossorigin><link href=\"//www.yogi-bare.co.uk/cdn/shop/t/116/assets/theme.css?v=16727466340529793661794842448\" rel=\"stylesheet\" type=\"text/css\" media=\"all\" />",
+          "<!-- Theme Javascript ============================================================== -->",
+          "<!-- Shopify app scripts =========================================================== -->"
+        ],
+        "confidence": 0.8500000000000001
+      }
+    ],
+    "shopifyId": 8262034292874,
+    "shopifyHandle": "evergrip-non-slip-matte-yoga-mat-midnight-black",
+    "shopifyVendor": "Yogi Bare",
+    "shopifyProductType": "Yoga Mat",
+    "shopifyTags": [
+      "_Bestseller",
+      "LIVE",
+      "Mat",
+      "review-non-slip-mat",
+      "Ships From",
+      "wholesale"
+    ],
+    "shopifyCreatedAt": "2024-08-14T11:19:12+01:00",
+    "shopifyPublishedAt": "2025-12-15T12:27:57+00:00",
+    "shopifyUpdatedAt": "2026-12-30T23:53:07+00:00",
+    "variantsCount": 1,
+    "minPrice": 72,
+    "maxPrice": 72,
+    "variantPriceValues": [
+      72
+    ],
+    "priceCurrency": "USD",
+    "minGrams": 2300,
+    "maxGrams": 2300,
+    "variantGramsValues": [
+      2300
+    ],
+    "variantGramsZeroOrMissingCount": 0,
+    "variantGramsCoverage": 1,
+    "variantGramsAllZeroOrMissing": false,
+    "isAvailable": false,
+    "thicknessMmMin": 4,
+    "thicknessMmMax": 4,
+    "thicknessMmx10Values": [
+      40
+    ],
+    "shopifyOptions": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/EverGrip_Minimal_Ships_From.webp?v=1796172759",
+        "width": 3334,
+        "height": 3334,
+        "position": 1
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Midnight_Black_Web_12.jpg?v=1771083746",
+        "width": 1920,
+        "height": 1920,
+        "position": 2
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/YB-Midnight.jpg?v=1771083746",
+        "width": 2000,
+        "height": 2000,
+        "position": 3
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Midnight_Black_Web_13.jpg?v=1771083746",
+        "width": 1920,
+        "height": 1920,
+        "position": 4
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Midnight_Black_Website_6_copy.jpg?v=1771083746",
+        "width": 1920,
+        "height": 1920,
+        "position": 5
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Midnight_Black_Website_3.jpg?v=1771083746",
+        "width": 1920,
+        "height": 1920,
+        "position": 6
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/2128/0363/files/Midnight_Black_Website_1_a5ebe7a7-7f61-43c4-ac8a-88d616e5b000.jpg?v=1771083746",
+        "width": 1920,
+        "height": 1920,
+        "position": 7
+      }
+    ]
+  }
+]
